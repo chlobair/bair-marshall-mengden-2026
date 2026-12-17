@@ -2,7 +2,8 @@
 
 
 This repository contains:
-- `cfos/`: the whole-brain c-Fos pipeline (iDISCO+ light-sheet volumes → stitching → atlas registration → cell detection → regional densities → statistics and figure data), adapted from Zimmerman et al. 2025 (https://github.com/cazimmerman/cta) and designed to run on a SLURM cluster
+- `cfos/`: the whole-brain c-Fos pipeline (iDISCO+ light-sheet volumes → stitching → atlas registration → cell detection → regional densities → statistics and figure data)
+- pipeline was adapted from Zimmerman et al. 2025 (https://github.com/cazimmerman/cta) and designed to run on a SLURM cluster
 - `section-atlas-registration/`: napari tools for registering coronal histology sections to the Allen atlas, counting labelled cells in and around a brain region, and mapping optic fiber placements
 - `behavior-annotator/`: a keyboard-driven tool for scoring behavior bouts in video
 
