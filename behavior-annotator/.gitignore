@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.asv
+.DS_Store
+Thumbs.db
+
+# videos and scoring output stay out of the repository
+*.mp4
+*.avi
+*.mov
+*.mkv
+*_annotations.csv

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+processed/
+qc/
+analysis/
+*.nii

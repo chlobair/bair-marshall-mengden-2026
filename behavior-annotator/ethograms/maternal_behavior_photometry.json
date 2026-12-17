@@ -1,0 +1,23 @@
+{
+  "name": "maternal_behavior_photometry",
+  "behaviors": [
+    {"key": "b", "name": "blue_light_on"},
+    {"key": "t", "name": "TTL_pulse"},
+    {"key": "i", "name": "subject_in"},
+    {"key": "o", "name": "subject_out"},
+    {"key": "a", "name": "approach_pup"},
+    {"key": "p", "name": "pup_sniff"},
+    {"key": "c", "name": "pup_contact"},
+    {"key": "r", "name": "retrieval"},
+    {"key": "n", "name": "nest_entry"},
+    {"key": "v", "name": "virgin_interaction"},
+    {"key": "m", "name": "male_interaction"},
+    {"key": "d", "name": "dam_interaction"},
+    {"key": "g", "name": "groom_self"},
+    {"key": "l", "name": "groom_other"},
+    {"key": "h", "name": "object_interaction"},
+    {"key": "e", "name": "eat"},
+    {"key": "x", "name": "attack_bite"},
+    {"key": "z", "name": "cage_change"}
+  ]
+}

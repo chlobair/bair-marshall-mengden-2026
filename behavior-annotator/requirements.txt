@@ -1,0 +1,4 @@
+decord
+opencv-python
+numpy
+pandas

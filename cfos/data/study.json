@@ -1,0 +1,67 @@
+{
+  "groups": ["Exp+Pup", "Naive+Pup", "Naive+NoPup", "Exp+NoPup"],
+  "reference_group": "Naive+NoPup",
+  "covariates": ["batch"],
+
+  "contrasts": {
+    "pup": {"label": "Pups (average)",
+            "weights": {"Exp+Pup": 0.5, "Naive+Pup": 0.5, "Exp+NoPup": -0.5, "Naive+NoPup": -0.5}},
+    "exp_pup": {"label": "Experienced: pup - no pup",
+                "weights": {"Exp+Pup": 1, "Exp+NoPup": -1}},
+    "naive_pup": {"label": "Naive: pup - no pup",
+                  "weights": {"Naive+Pup": 1, "Naive+NoPup": -1}},
+    "pup_exp_vs_naive": {"label": "Experienced (pup) - Naive (pup)",
+                         "weights": {"Exp+Pup": 1, "Naive+Pup": -1}},
+    "experience": {"label": "Experience (average)",
+                   "weights": {"Exp+Pup": 0.5, "Exp+NoPup": 0.5, "Naive+Pup": -0.5, "Naive+NoPup": -0.5}},
+    "exp_x_pup": {"label": "Experience x pup",
+                  "weights": {"Exp+Pup": 1, "Naive+Pup": -1, "Exp+NoPup": -1, "Naive+NoPup": 1}},
+    "nopup_exp_vs_naive": {"label": "No pup: experienced - naive",
+                           "weights": {"Exp+NoPup": 1, "Naive+NoPup": -1}}
+  },
+  "fdr": 0.10,
+
+  "detection_k": 7,
+  "region_filters": {
+    "min_fraction_imaged": 0.80,
+    "min_radius_um": 260.0,
+    "min_mean_cells": 50.0,
+    "exclude_divisions": ["MY", "CB"],
+    "exclude_regions": ["MOB", "AOB", "FRP"]
+  },
+  "merged_regions": {
+    "CEAlc": {"parts": ["CEAc", "CEAl"], "name": "Central amygdalar nucleus, lateral + capsular parts"}
+  },
+  "planned_regions": ["CEAlc", "CEAm", "MEA", "MPOA", "AHN", "DMH", "PVi", "AUD", "BST", "LHA", "PAG"],
+
+  "family": {
+    "key": "AMY",
+    "name": "Amygdala",
+    "subtrees": [["LA", "BLA", "BMA", "PA"], ["COA", "PAA", "NLOT"], ["CEA", "MEA", "IA", "AAA", "BA"]]
+  },
+  "bands": ["Isocortex", "OLF", "HPF", "CTXsp", "AMY", "STR", "PAL", "TH", "HY", "MB", "P"],
+
+  "enrichment": {
+    "contrasts": ["exp_pup", "naive_pup", "pup"],
+    "top": 50,
+    "min_regions": 5,
+    "permutation": {
+      "contrast": "pup",
+      "exchange": [["Exp+Pup", "Exp+NoPup"], ["Naive+Pup", "Naive+NoPup"]],
+      "within": ["batch"]
+    }
+  },
+
+  "figures": {
+    "group_order": ["Exp+Pup", "Naive+Pup", "Exp+NoPup", "Naive+NoPup"],
+    "top_list": "pup",
+    "heatmap": ["exp_pup", "naive_pup", "pup_exp_vs_naive"],
+    "family_table": ["pup", "exp_pup", "naive_pup", "pup_exp_vs_naive"],
+    "maps": ["exp_pup", "naive_pup"],
+    "division_plots": ["exp_pup", "naive_pup"],
+    "voxel_map_levels_mm": [1.0, 0.5, 0.0, -0.5, -1.0, -1.5, -2.0, -2.5, -3.5],
+    "voxel_map_limit": 15000,
+    "atlas_map_levels_mm": [-1.0, -1.5, -2.0],
+    "atlas_map_limit": 80.0
+  }
+}

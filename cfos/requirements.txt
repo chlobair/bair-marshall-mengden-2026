@@ -1,0 +1,12 @@
+# Python 3.13; the versions the analysis was run with.
+numpy==2.5.3
+scipy==1.18.1
+scikit-image==0.26.0
+matplotlib==3.11.2
+tifffile==2026.9.9
+brainglobe-atlasapi==3.0.1   # Allen CCFv3 at 25 um, downloaded on first use
+itk==5.4.7
+itk-elastix==0.25.4
+aicspylibczi==4.0.0          # only for volumes stored as CZI
+zarr==3.3.0                  # only for compressed or tiled TIFF volumes
+napari==0.9.1                # landmark_editor.py only

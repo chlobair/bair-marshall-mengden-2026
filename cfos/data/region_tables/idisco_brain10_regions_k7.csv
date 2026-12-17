@@ -1,0 +1,672 @@
+brain,group,k,region_id,acronym,name,n_cells,region_volume_mm3,region_volume_atlas_mm3,frac_region_imaged,density_per_mm3,density_per_mm3_atlas_volume,n_low_ml,n_high_ml,region_volume_low_ml_mm3,region_volume_high_ml_mm3,density_low_ml_per_mm3,density_high_ml_per_mm3
+idisco_brain10,Naive+Pup,7.0,961,PIR,Piriform area,190912,10.9085,11.5657,0.9432,17501.21,16506.8,104879,86033,5.7825,5.126,18137.26,16783.7
+idisco_brain10,Naive+Pup,7.0,507,MOB,Main olfactory bulb,154891,15.3015,16.4632,0.9294,10122.62,9408.29,56401,98490,7.7365,7.565,7290.28,13019.17
+idisco_brain10,Naive+Pup,7.0,1041,PFL,Paraflocculus,105289,5.7265,5.7265,1.0,18386.42,18386.42,87381,17908,2.8621,2.8644,30530.45,6252.01
+idisco_brain10,Naive+Pup,7.0,672,CP,Caudoputamen,102248,26.0193,26.0193,1.0,3929.69,3929.69,50313,51935,13.0092,13.0102,3867.51,3991.87
+idisco_brain10,Naive+Pup,7.0,159,AON,Anterior olfactory nucleus,81010,4.8697,4.8697,1.0,16635.51,16635.51,38820,42190,2.4347,2.435,15944.65,17326.27
+idisco_brain10,Naive+Pup,7.0,1025,PRM,Paramedian lobule,77518,4.8821,4.8821,1.0,15878.13,15878.13,43711,33807,2.441,2.441,17906.89,13849.39
+idisco_brain10,Naive+Pup,7.0,1064,ANcr2,Crus 2,75665,5.1126,5.1126,1.0,14799.73,14799.73,32869,42796,2.5562,2.5564,12858.68,16740.59
+idisco_brain10,Naive+Pup,7.0,429,SPVC,"Spinal nucleus of the trigeminal, caudal part",68933,1.6817,1.6817,1.0,40990.37,40990.37,39845,29088,0.8413,0.8404,47362.28,34611.83
+idisco_brain10,Naive+Pup,7.0,754,OT,Olfactory tubercle,67776,3.8191,3.8191,1.0,17746.76,17746.76,29414,38362,1.9092,1.9099,15406.55,20086.13
+idisco_brain10,Naive+Pup,7.0,1056,ANcr1,Crus 1,65581,5.6954,5.6954,1.0,11514.81,11514.81,35707,29874,2.8486,2.8468,12534.89,10494.07
+idisco_brain10,Naive+Pup,7.0,382,CA1,Field CA1,56598,10.2092,10.2092,1.0,5543.8,5543.8,30379,26219,5.1042,5.1051,5951.82,5135.87
+idisco_brain10,Naive+Pup,7.0,354,MY,Medulla,48503,5.3165,5.3165,1.0,9123.16,9123.16,22367,26136,2.643,2.6734,8462.63,9776.18
+idisco_brain10,Naive+Pup,7.0,1091,"CUL4, 5",Lobules IV-V,48222,6.7256,6.7256,1.0,7169.87,7169.87,22845,25377,3.3537,3.372,6811.9,7525.91
+idisco_brain10,Naive+Pup,7.0,821,VISp2/3,"Primary visual area, layer 2/3",44167,1.5858,1.9997,0.793,27851.61,22086.43,29890,14277,0.9997,0.5861,29898.41,24360.23
+idisco_brain10,Naive+Pup,7.0,943,MOp2/3,"Primary motor area, Layer 2/3",42930,3.378,3.6891,0.9157,12708.53,11637.05,28637,14293,1.7579,1.6202,16290.69,8821.9
+idisco_brain10,Naive+Pup,7.0,1033,COPY,Copula pyramidis,40255,2.5067,2.5067,1.0,16059.04,16059.04,23239,17016,1.2538,1.2529,18535.13,13581.22
+idisco_brain10,Naive+Pup,7.0,936,DEC,Declive (VI),38305,3.3329,3.3329,1.0,11493.13,11493.13,19307,18998,1.6612,1.6716,11622.19,11364.88
+idisco_brain10,Naive+Pup,7.0,56,ACB,Nucleus accumbens,35629,4.3983,4.3983,1.0,8100.69,8100.69,16460,19169,2.1995,2.1987,7483.41,8718.2
+idisco_brain10,Naive+Pup,7.0,313,MB,Midbrain,34421,6.7674,6.7674,1.0,5086.27,5086.27,15336,19085,3.3679,3.3996,4553.61,5613.96
+idisco_brain10,Naive+Pup,7.0,698,OLF,Olfactory areas,33877,3.5371,5.0294,0.7033,9577.72,6735.81,16702,17175,1.8072,1.7299,9242.14,9928.28
+idisco_brain10,Naive+Pup,7.0,767,MOs5,"Secondary motor area, layer 5",33119,4.4178,4.5228,0.9768,7496.75,7322.68,21969,11150,2.2493,2.1685,9766.92,5141.91
+idisco_brain10,Naive+Pup,7.0,728,arb,arbor vitae,31406,6.9213,6.9213,1.0,4537.61,4537.61,17619,13787,3.4555,3.4658,5098.9,3978.0
+idisco_brain10,Naive+Pup,7.0,962,MOs2/3,"Secondary motor area, layer 2/3",29355,2.3949,3.8045,0.6295,12257.34,7715.86,23048,6307,1.3723,1.0226,16795.58,6167.46
+idisco_brain10,Naive+Pup,7.0,1007,SIM,Simple lobule,29355,5.6948,5.6948,1.0,5154.66,5154.66,13050,16305,2.8468,2.848,4584.07,5725.01
+idisco_brain10,Naive+Pup,7.0,1090,SSs5,"Supplemental somatosensory area, layer 5",28522,2.0905,2.1855,0.9565,13643.73,13050.47,17783,10739,1.0927,0.9978,16273.85,10763.22
+idisco_brain10,Naive+Pup,7.0,806,SSs2/3,"Supplemental somatosensory area, layer 2/3",28126,1.6663,2.1448,0.7769,16879.5,13113.41,24900,3226,1.0725,0.5938,23217.12,5432.83
+idisco_brain10,Naive+Pup,7.0,1097,HY,Hypothalamus,27358,2.7567,2.7567,1.0,9924.12,9924.12,11412,15946,1.3763,1.3804,8291.53,11551.93
+idisco_brain10,Naive+Pup,7.0,721,VISp4,"Primary visual area, layer 4",25858,0.9105,1.0244,0.8888,28400.76,25242.71,16401,9457,0.5122,0.3983,32021.48,23744.53
+idisco_brain10,Naive+Pup,7.0,437,SPVI,"Spinal nucleus of the trigeminal, interpolar part",25488,1.846,1.846,1.0,13807.38,13807.38,5576,19912,0.9227,0.9233,6043.01,21567.29
+idisco_brain10,Naive+Pup,7.0,687,RSPv5,"Retrosplenial area, ventral part, layer 5",25228,1.6639,1.6767,0.9923,15162.05,15046.05,11819,13409,0.8398,0.8241,14073.38,16271.52
+idisco_brain10,Naive+Pup,7.0,852,PARN,Parvicellular reticular nucleus,24958,2.2474,2.2474,1.0,11105.17,11105.17,7816,17142,1.1255,1.122,6944.66,15278.71
+idisco_brain10,Naive+Pup,7.0,778,VISp5,"Primary visual area, layer 5",23954,1.4795,1.5522,0.9532,16190.09,15431.95,13449,10505,0.7762,0.7033,17326.65,14935.8
+idisco_brain10,Naive+Pup,7.0,997,root,root,23628,3.5508,3.5508,1.0,6654.28,6654.25,12297,11331,1.7694,1.7814,6949.79,6360.76
+idisco_brain10,Naive+Pup,7.0,931,PG,Pontine gray,23116,0.964,0.964,1.0,23978.09,23978.09,10848,12268,0.482,0.4821,22506.95,25448.98
+idisco_brain10,Naive+Pup,7.0,771,P,Pons,22805,3.6148,3.6148,1.0,6308.82,6308.82,9963,12842,1.7983,1.8165,5540.39,7069.52
+idisco_brain10,Naive+Pup,7.0,655,COApl,"Cortical amygdalar area, posterior part, lateral zone",22749,1.202,1.202,1.0,18925.46,18925.46,12439,10310,0.601,0.601,20696.63,17154.3
+idisco_brain10,Naive+Pup,7.0,52,ENTl3,"Entorhinal area, lateral part, layer 3",22696,0.9813,1.3169,0.7452,23127.47,17234.54,17833,4863,0.6591,0.3223,27058.13,15089.3
+idisco_brain10,Naive+Pup,7.0,957,UVU,Uvula (IX),22584,2.1914,2.1914,1.0,10305.93,10305.93,8812,13772,1.0905,1.1008,8080.58,12510.4
+idisco_brain10,Naive+Pup,7.0,20,ENTl2,"Entorhinal area, lateral part, layer 2",22337,1.0632,1.6032,0.6632,21008.54,13933.14,18797,3540,0.8019,0.2614,23441.77,13543.76
+idisco_brain10,Naive+Pup,7.0,1101,AId5,"Agranular insular area, dorsal part, layer 5",22268,1.5099,1.5099,1.0,14748.24,14748.24,10284,11984,0.7542,0.7557,13635.3,15859.06
+idisco_brain10,Naive+Pup,7.0,139,ENTl5,"Entorhinal area, lateral part, layer 5",21962,1.2649,1.4281,0.8857,17362.12,15378.04,15868,6094,0.7134,0.5515,22241.61,11049.86
+idisco_brain10,Naive+Pup,7.0,788,PAA,Piriform-amygdalar area,21750,1.1912,1.1912,1.0,18258.13,18258.13,11864,9886,0.5956,0.5957,19920.14,16596.39
+idisco_brain10,Naive+Pup,7.0,1098,MDRNd,"Medullary reticular nucleus, dorsal part",21645,1.0926,1.0926,1.0,19810.94,19810.94,14626,7019,0.5462,0.5464,26779.12,12845.75
+idisco_brain10,Naive+Pup,7.0,403,MEA,Medial amygdalar nucleus,21530,2.0277,2.0277,1.0,10618.01,10618.01,10038,11492,1.0132,1.0145,9906.89,11328.27
+idisco_brain10,Naive+Pup,7.0,543,ENTm2,"Entorhinal area, medial part, dorsal zone, layer 2",21168,1.2604,1.2605,1.0,16794.17,16793.54,11760,9408,0.6307,0.6297,18645.86,14939.63
+idisco_brain10,Naive+Pup,7.0,648,MOp5,"Primary motor area, Layer 5",19645,3.2647,3.2728,0.9975,6017.39,6002.57,10009,9636,1.6362,1.6285,6117.21,5917.1
+idisco_brain10,Naive+Pup,7.0,657,SSp-m2/3,"Primary somatosensory area, mouth, layer 2/3",19430,1.4922,1.4988,0.9956,13020.88,12964.0,12108,7322,0.7491,0.7432,16164.21,9852.57
+idisco_brain10,Naive+Pup,7.0,342,SI,Substantia innominata,19342,3.0278,3.0278,1.0,6388.04,6388.04,9042,10300,1.5138,1.514,5973.06,6802.96
+idisco_brain10,Naive+Pup,7.0,663,COApm,"Cortical amygdalar area, posterior part, medial zone",19249,1.2952,1.2952,1.0,14862.12,14862.12,9427,9822,0.6476,0.6476,14557.67,15166.55
+idisco_brain10,Naive+Pup,7.0,795,PAG,Periaqueductal gray,19141,4.307,4.307,1.0,4444.18,4444.18,9213,9928,2.1505,2.1565,4284.06,4603.86
+idisco_brain10,Naive+Pup,7.0,136,IRN,Intermediate reticular nucleus,18550,2.776,2.776,1.0,6682.16,6682.16,10013,8537,1.3879,1.3882,7214.55,6149.88
+idisco_brain10,Naive+Pup,7.0,477,STR,Striatum,18493,2.6807,2.6807,1.0,6898.6,6898.6,9043,9450,1.3352,1.3455,6772.99,7023.25
+idisco_brain10,Naive+Pup,7.0,664,ENTm3,"Entorhinal area, medial part, dorsal zone, layer 3",18329,0.9834,0.9834,1.0,18638.28,18638.28,9676,8653,0.4915,0.4919,19684.8,17592.43
+idisco_brain10,Naive+Pup,7.0,828,ICe,"Inferior colliculus, external nucleus",18173,1.998,1.998,1.0,9095.74,9095.74,9530,8643,0.9988,0.9992,9541.78,8649.89
+idisco_brain10,Naive+Pup,7.0,463,CA3,Field CA3,17929,6.2638,6.2638,1.0,2862.31,2862.31,9493,8436,3.1316,3.1323,3031.39,2693.26
+idisco_brain10,Naive+Pup,7.0,566,TR,Postpiriform transition area,17779,1.3235,1.3986,0.9464,13433.0,12712.34,9690,8089,0.6995,0.6241,13853.68,12961.52
+idisco_brain10,Naive+Pup,7.0,502,SUB,Subiculum,17692,2.1036,2.1036,1.0,8410.43,8410.43,9801,7891,1.0516,1.052,9320.42,7500.84
+idisco_brain10,Naive+Pup,7.0,862,SSs6a,"Supplemental somatosensory area, layer 6a",17403,2.074,2.074,1.0,8390.84,8390.84,5716,11687,1.0377,1.0363,5508.32,11277.15
+idisco_brain10,Naive+Pup,7.0,661,VII,Facial motor nucleus,17229,0.9173,0.9173,1.0,18782.04,18782.04,9397,7832,0.4585,0.4588,20493.0,17071.9
+idisco_brain10,Naive+Pup,7.0,984,CENT3,Lobule III,16675,2.7408,2.7408,1.0,6083.89,6083.89,7460,9215,1.3646,1.3762,5466.77,6695.81
+idisco_brain10,Naive+Pup,7.0,1048,GRN,Gigantocellular reticular nucleus,16596,2.6168,2.6168,1.0,6342.14,6342.14,7679,8917,1.3066,1.3102,5876.97,6806.06
+idisco_brain10,Naive+Pup,7.0,1035,SSs4,"Supplemental somatosensory area, layer 4",16438,0.9958,1.1658,0.8541,16507.9,14099.66,12543,3895,0.5832,0.4126,21507.66,9440.64
+idisco_brain10,Naive+Pup,7.0,128,MRN,Midbrain reticular nucleus,16415,5.1413,5.1413,1.0,3192.75,3192.75,6718,9697,2.5722,2.5691,2611.75,3774.46
+idisco_brain10,Naive+Pup,7.0,484682520,or,optic radiation,16289,1.8503,1.8503,1.0,8803.45,8803.45,7026,9263,0.9222,0.9281,7618.71,9980.67
+idisco_brain10,Naive+Pup,7.0,952,EPd,"Endopiriform nucleus, dorsal part",16102,1.8171,1.8171,1.0,8861.4,8861.4,7989,8113,0.9088,0.9083,8790.44,8932.41
+idisco_brain10,Naive+Pup,7.0,312782636,VISpor2/3,"Postrhinal area, layer 2/3",15959,0.3723,0.3739,0.9957,42871.73,42687.17,9564,6395,0.187,0.1853,51157.21,34512.18
+idisco_brain10,Naive+Pup,7.0,194,LHA,Lateral hypothalamic area,15896,2.0714,2.0714,1.0,7674.01,7674.01,7238,8658,1.0361,1.0353,6986.07,8362.44
+idisco_brain10,Naive+Pup,7.0,10,SCig,"Superior colliculus, motor related, intermediate gray layer",15848,2.0368,2.0368,1.0,7780.73,7780.73,7328,8520,1.0163,1.0205,7210.27,8348.85
+idisco_brain10,Naive+Pup,7.0,289,TEa5,"Temporal association areas, layer 5",15695,0.6514,0.9512,0.6848,24095.18,16499.89,11894,3801,0.4753,0.1761,25023.54,21588.92
+idisco_brain10,Naive+Pup,7.0,328,AId2/3,"Agranular insular area, dorsal part, layer 2/3",15447,0.9257,0.9257,1.0,16687.06,16687.06,10239,5208,0.4632,0.4625,22107.01,11259.78
+idisco_brain10,Naive+Pup,7.0,1047,SSp-bfd4,"Primary somatosensory area, barrel field, layer 4",14777,0.9075,1.2826,0.7075,16282.92,11520.76,10028,4749,0.6413,0.2662,15637.83,17836.62
+idisco_brain10,Naive+Pup,7.0,593,VISp1,"Primary visual area, layer 1",14774,0.8945,1.2617,0.709,16516.49,11709.86,11562,3212,0.6164,0.2781,18756.16,11551.36
+idisco_brain10,Naive+Pup,7.0,842,SCsg,"Superior colliculus, superficial gray layer",14693,1.152,1.152,1.0,12754.51,12754.51,7275,7418,0.5754,0.5765,12642.55,12866.26
+idisco_brain10,Naive+Pup,7.0,1084,PRE,Presubiculum,14581,0.924,0.924,1.0,15780.84,15780.84,5972,8609,0.4619,0.4621,12929.03,18631.68
+idisco_brain10,Naive+Pup,7.0,33,VISp6a,"Primary visual area, layer 6a",14409,1.0653,1.0685,0.997,13525.41,13484.67,7962,6447,0.534,0.5313,14909.68,12134.1
+idisco_brain10,Naive+Pup,7.0,28,ENTl6a,"Entorhinal area, lateral part, layer 6a",14366,1.0466,1.0493,0.9975,13726.02,13691.28,9510,4856,0.5239,0.5227,18152.64,9289.61
+idisco_brain10,Naive+Pup,7.0,727,ENTm5,"Entorhinal area, medial part, dorsal zone, layer 5",14342,0.9135,0.9135,1.0,15699.79,15699.79,7407,6935,0.4568,0.4567,16215.08,15184.4
+idisco_brain10,Naive+Pup,7.0,978,PGRNl,"Paragigantocellular reticular nucleus, lateral part",14217,0.7101,0.7101,1.0,20022.18,20022.18,7649,6568,0.355,0.3551,21547.43,18497.34
+idisco_brain10,Naive+Pup,7.0,201,SSp-bfd2/3,"Primary somatosensory area, barrel field, layer 2/3",14063,0.8708,1.5163,0.5743,16149.0,9274.47,12712,1351,0.7582,0.1126,16765.61,11997.22
+idisco_brain10,Naive+Pup,7.0,108,chpl,choroid plexus,13990,1.4446,1.4446,1.0,9684.17,9684.17,5819,8171,0.7168,0.7278,8118.06,11226.55
+idisco_brain10,Naive+Pup,7.0,1037,POST,Postsubiculum,13943,1.0804,1.0804,1.0,12905.7,12905.7,7849,6094,0.5402,0.5402,14530.98,11280.62
+idisco_brain10,Naive+Pup,7.0,955,LRNm,"Lateral reticular nucleus, magnocellular part",13818,0.5125,0.5125,1.0,26959.49,26959.49,6604,7214,0.2564,0.2561,25752.86,28167.65
+idisco_brain10,Naive+Pup,7.0,847,AUDp5,"Primary auditory area, layer 5",13736,0.6062,0.7145,0.8484,22657.9,19223.79,9588,4148,0.3574,0.2488,26824.27,16672.24
+idisco_brain10,Naive+Pup,7.0,944,FOTU,Folium-tuber vermis (VII),13643,1.0552,1.0552,1.0,12929.07,12929.07,6596,7047,0.5256,0.5296,12548.5,13306.82
+idisco_brain10,Naive+Pup,7.0,794,sptV,spinal tract of the trigeminal nerve,13367,1.629,1.629,1.0,8205.49,8205.49,6730,6637,0.8136,0.8154,8271.78,8139.35
+idisco_brain10,Naive+Pup,7.0,1015,ACAd5,"Anterior cingulate area, dorsal part, layer 5",13127,1.1977,1.1982,0.9995,10960.43,10955.29,8175,4952,0.6005,0.5972,13613.66,8292.42
+idisco_brain10,Naive+Pup,7.0,950,SSp-m4,"Primary somatosensory area, mouth, layer 4",13043,0.9471,0.9471,1.0,13771.38,13771.38,5898,7145,0.4737,0.4734,12451.25,15092.25
+idisco_brain10,Naive+Pup,7.0,526,ENTm1,"Entorhinal area, medial part, dorsal zone, layer 1",12985,1.2442,1.2455,0.999,10436.27,10425.79,7202,5783,0.6226,0.6216,11567.74,9303.04
+idisco_brain10,Naive+Pup,7.0,639,COAa,"Cortical amygdalar area, anterior part",12663,0.7678,0.7678,1.0,16491.64,16491.64,5801,6862,0.3837,0.3841,15117.23,17864.7
+idisco_brain10,Naive+Pup,7.0,820,ICd,"Inferior colliculus, dorsal nucleus",12346,1.3226,1.3226,1.0,9334.47,9334.47,6971,5375,0.6615,0.6612,10538.92,8129.5
+idisco_brain10,Naive+Pup,7.0,10703,DG-mo,"Dentate gyrus, molecular layer",12335,4.3108,4.3108,1.0,2861.39,2861.39,5366,6969,2.1543,2.1565,2490.8,3231.6
+idisco_brain10,Naive+Pup,7.0,1049,FL,Flocculus,12279,1.3355,1.3355,1.0,9193.99,9193.99,7718,4561,0.6676,0.668,11561.46,6828.0
+idisco_brain10,Naive+Pup,7.0,665,lot,"lateral olfactory tract, body",11920,0.9051,0.9051,1.0,13169.68,13169.68,5637,6283,0.4523,0.4528,12462.19,13876.46
+idisco_brain10,Naive+Pup,7.0,694,AIv2/3,"Agranular insular area, ventral part, layer 2/3",11871,0.5943,0.5943,1.0,19975.39,19975.39,5363,6508,0.2971,0.2972,18051.54,21898.63
+idisco_brain10,Naive+Pup,7.0,163,AIp2/3,"Agranular insular area, posterior part, layer 2/3",11820,0.6388,0.8031,0.7954,18503.99,14717.22,9115,2705,0.4016,0.2372,22697.07,11404.48
+idisco_brain10,Naive+Pup,7.0,968,NOD,Nodulus (X),11798,1.518,1.518,1.0,7772.31,7772.31,4167,7631,0.7556,0.7623,5514.53,10010.33
+idisco_brain10,Naive+Pup,7.0,430,RSPv2/3,"Retrosplenial area, ventral part, layer 2/3",11702,0.975,1.019,0.9568,12002.44,11483.46,7111,4591,0.4983,0.4767,14270.16,9631.68
+idisco_brain10,Naive+Pup,7.0,610,RSPd5,"Retrosplenial area, dorsal part, layer 5",11267,0.8607,1.2053,0.7141,13090.46,9348.15,6982,4285,0.5581,0.3026,12511.14,14158.71
+idisco_brain10,Naive+Pup,7.0,312782644,VISpor5,"Postrhinal area, layer 5",11135,0.385,0.385,1.0,28923.25,28923.25,6086,5049,0.1924,0.1926,31633.56,26215.8
+idisco_brain10,Naive+Pup,7.0,800,AIv5,"Agranular insular area, ventral part, layer 5",11065,0.7204,0.7204,1.0,15360.39,15360.39,4814,6251,0.3606,0.3598,13351.36,17373.69
+idisco_brain10,Naive+Pup,7.0,363,PL5,"Prelimbic area, layer 5",10911,0.9717,0.985,0.9865,11228.74,11076.81,6954,3957,0.4902,0.4815,14185.96,8218.07
+idisco_brain10,Naive+Pup,7.0,574,TRN,Tegmental reticular nucleus,10867,0.6897,0.6897,1.0,15754.98,15754.98,4456,6411,0.3446,0.3452,12932.34,18572.51
+idisco_brain10,Naive+Pup,7.0,854,SSp-ul2/3,"Primary somatosensory area, upper limb, layer 2/3",10789,0.6635,0.9785,0.6781,16260.36,11025.71,9933,856,0.489,0.1745,20310.94,4906.32
+idisco_brain10,Naive+Pup,7.0,843,PAR,Parasubiculum,10534,0.9327,0.9327,1.0,11294.62,11294.62,4663,5871,0.4666,0.466,9993.37,12597.45
+idisco_brain10,Naive+Pup,7.0,1016,onl,olfactory nerve layer of main olfactory bulb,10486,2.9681,4.1429,0.7164,3532.85,2531.09,5322,5164,1.5072,1.4609,3531.01,3534.75
+idisco_brain10,Naive+Pup,7.0,17,SCiw,"Superior colliculus, motor related, intermediate white layer",10428,2.0928,2.0928,1.0,4982.88,4982.88,5286,5142,1.0451,1.0477,5058.07,4907.88
+idisco_brain10,Naive+Pup,7.0,1023,AUDv5,"Ventral auditory area, layer 5",10325,0.3572,0.6042,0.5911,28907.65,17087.74,9472,853,0.3022,0.055,31341.54,15522.32
+idisco_brain10,Naive+Pup,7.0,146,PRNr,Pontine reticular nucleus,10130,2.3635,2.3635,1.0,4286.02,4286.02,3502,6628,1.1821,1.1814,2962.58,5610.19
+idisco_brain10,Naive+Pup,7.0,630,ORBl5,"Orbital area, lateral part, layer 5",9931,1.2076,1.2076,1.0,8223.69,8223.69,5039,4892,0.6035,0.6041,8349.41,8098.08
+idisco_brain10,Naive+Pup,7.0,1021,MOs6a,"Secondary motor area, layer 6a",9871,2.3781,2.3781,1.0,4150.8,4150.8,6184,3687,1.1892,1.1889,5200.26,3101.13
+idisco_brain10,Naive+Pup,7.0,81,VL,lateral ventricle,9642,2.1187,2.1187,1.0,4550.93,4550.93,3920,5722,1.0622,1.0565,3690.55,5415.92
+idisco_brain10,Naive+Pup,7.0,288,ORBvl2/3,"Orbital area, ventrolateral part, layer 2/3",9575,0.5235,0.5235,1.0,18291.45,18291.45,4445,5130,0.2618,0.2617,16979.83,19603.53
+idisco_brain10,Naive+Pup,7.0,654,SSp-n4,"Primary somatosensory area, nose, layer 4",9559,0.5415,0.5481,0.9881,17652.31,17441.44,5443,4116,0.2741,0.2674,19857.04,15392.31
+idisco_brain10,Naive+Pup,7.0,971,fp,"corpus callosum, posterior forceps",9460,1.3626,1.3626,1.0,6942.72,6942.72,4130,5330,0.6815,0.6811,6060.3,7825.65
+idisco_brain10,Naive+Pup,7.0,702,SSp-n5,"Primary somatosensory area, nose, layer 5",9357,0.567,0.567,1.0,16501.74,16501.74,4293,5064,0.2835,0.2835,15142.02,17861.45
+idisco_brain10,Naive+Pup,7.0,811,ICc,"Inferior colliculus, central nucleus",9343,1.1263,1.1263,1.0,8295.33,8295.33,5480,3863,0.5633,0.563,9727.63,6862.03
+idisco_brain10,Naive+Pup,7.0,743,ENTm6,"Entorhinal area, medial part, dorsal zone, layer 6",9278,0.6279,0.6279,1.0,14777.19,14777.19,5165,4113,0.3139,0.314,16453.96,13100.68
+idisco_brain10,Naive+Pup,7.0,484682470,ProS,Prosubiculum,9161,1.2998,1.2998,1.0,7048.02,7048.02,4698,4463,0.6499,0.6499,7228.73,6867.31
+idisco_brain10,Naive+Pup,7.0,83,IO,Inferior olivary complex,9149,0.5097,0.5097,1.0,17950.76,17950.76,3819,5330,0.2552,0.2545,14964.55,20945.6
+idisco_brain10,Naive+Pup,7.0,774,RSPagl5,"Retrosplenial area, lateral agranular part, layer 5",9137,0.5741,0.7328,0.7835,15915.52,12469.46,5737,3400,0.3658,0.2083,15682.23,16325.31
+idisco_brain10,Naive+Pup,7.0,88,AHN,Anterior hypothalamic nucleus,9104,0.7104,0.7104,1.0,12815.2,12815.2,4176,4928,0.3547,0.3557,11773.74,13853.64
+idisco_brain10,Naive+Pup,7.0,873,SSs1,"Supplemental somatosensory area, layer 1",8964,0.8379,1.2475,0.6717,10697.89,7185.84,8925,39,0.624,0.2139,14302.88,182.31
+idisco_brain10,Naive+Pup,7.0,974,SSp-m5,"Primary somatosensory area, mouth, layer 5",8942,1.218,1.218,1.0,7341.73,7341.73,3448,5494,0.6087,0.6092,5664.36,9017.64
+idisco_brain10,Naive+Pup,7.0,1009,fiber tracts,fiber tracts,8827,1.5533,1.5533,1.0,5682.64,5682.64,4869,3958,0.7765,0.7768,6270.32,5095.18
+idisco_brain10,Naive+Pup,7.0,651,NTS,Nucleus of the solitary tract,8721,0.8493,0.8493,1.0,10268.68,10268.68,3769,4952,0.4237,0.4256,8895.38,11635.94
+idisco_brain10,Naive+Pup,7.0,614,TU,Tuberal nucleus,8635,0.5234,0.5234,1.0,16496.72,16496.72,3361,5274,0.2618,0.2617,12838.96,20156.22
+idisco_brain10,Naive+Pup,7.0,1070,SSp-bfd5,"Primary somatosensory area, barrel field, layer 5",8578,1.1258,1.2082,0.9318,7619.28,7099.98,3052,5526,0.604,0.5218,5053.11,10589.38
+idisco_brain10,Naive+Pup,7.0,344,AIp5,"Agranular insular area, posterior part, layer 5",8518,0.7214,0.7526,0.9585,11808.01,11318.43,5098,3420,0.3763,0.345,13546.13,9912.15
+idisco_brain10,Naive+Pup,7.0,838,SSp-n2/3,"Primary somatosensory area, nose, layer 2/3",8357,0.5569,0.6403,0.8697,15005.27,13050.8,5790,2567,0.3202,0.2368,18083.15,10842.66
+idisco_brain10,Naive+Pup,7.0,605,TTv,"Taenia tecta, ventral part",8245,0.7196,0.7196,1.0,11457.36,11457.36,4217,4028,0.3592,0.3604,11740.39,11175.31
+idisco_brain10,Naive+Pup,7.0,729,TEa6a,"Temporal association areas, layer 6a",8186,0.4672,0.5248,0.8902,17520.12,15597.02,5034,3152,0.2614,0.2059,19260.84,15310.26
+idisco_brain10,Naive+Pup,7.0,1125,ORBvl5,"Orbital area, ventrolateral part, layer 5",8183,0.6194,0.6194,1.0,13212.04,13212.04,4123,4060,0.31,0.3094,13302.01,13121.91
+idisco_brain10,Naive+Pup,7.0,122,POR,"Superior olivary complex, periolivary region",8168,0.365,0.365,1.0,22376.17,22376.17,3904,4264,0.182,0.183,21450.55,23296.57
+idisco_brain10,Naive+Pup,7.0,780,PA,Posterior amygdalar nucleus,8098,0.966,0.966,1.0,8383.43,8383.43,3583,4515,0.4831,0.4828,7416.54,9350.85
+idisco_brain10,Naive+Pup,7.0,656,MOs1,"Secondary motor area, layer 1",8069,0.5943,2.3242,0.2557,13577.39,3471.77,6511,1558,0.3864,0.2079,16850.14,7494.33
+idisco_brain10,Naive+Pup,7.0,1093,PRNc,"Pontine reticular nucleus, caudal part",8004,2.3481,2.3481,1.0,3408.72,3408.72,3803,4201,1.1741,1.174,3239.14,3578.32
+idisco_brain10,Naive+Pup,7.0,1038,SSp-bfd6a,"Primary somatosensory area, barrel field, layer 6a",7937,1.297,1.2976,0.9996,6119.29,6116.78,3056,4881,0.6488,0.6482,4710.03,7529.87
+idisco_brain10,Naive+Pup,7.0,851,SCop,"Superior colliculus, optic layer",7888,0.643,0.643,1.0,12266.6,12266.6,4026,3862,0.321,0.322,12542.06,11992.04
+idisco_brain10,Naive+Pup,7.0,951,PYR,Pyramus (VIII),7877,1.2479,1.2479,1.0,6312.25,6312.25,3541,4336,0.6212,0.6267,5700.52,6918.57
+idisco_brain10,Naive+Pup,7.0,274,RSPd6a,"Retrosplenial area, dorsal part, layer 6a",7853,0.7526,0.757,0.9943,10434.15,10374.49,4237,3616,0.3777,0.375,11219.2,9643.47
+idisco_brain10,Naive+Pup,7.0,1058,VISC5,"Visceral area, layer 5",7843,0.5865,0.7062,0.8306,13371.84,11106.12,6630,1213,0.3534,0.2331,18760.28,5203.22
+idisco_brain10,Naive+Pup,7.0,466,alv,alveus,7834,1.3965,1.3965,1.0,5609.55,5609.55,4167,3667,0.6996,0.697,5956.58,5261.24
+idisco_brain10,Naive+Pup,7.0,307,MARN,Magnocellular reticular nucleus,7776,0.5328,0.5328,1.0,14594.68,14594.68,3516,4260,0.2658,0.267,13228.92,15954.12
+idisco_brain10,Naive+Pup,7.0,976,CENT2,Lobule II,7649,1.3343,1.3343,1.0,5732.41,5732.41,3993,3656,0.6628,0.6715,6024.04,5444.53
+idisco_brain10,Naive+Pup,7.0,351,BST,Bed nuclei of the stria terminalis,7646,1.3405,1.3405,1.0,5703.84,5703.84,3019,4627,0.6702,0.6703,4504.39,6903.23
+idisco_brain10,Naive+Pup,7.0,693,VMH,Ventromedial hypothalamic nucleus,7641,0.5495,0.5495,1.0,13904.97,13904.97,2396,5245,0.2743,0.2752,8734.56,19058.65
+idisco_brain10,Naive+Pup,7.0,966,EPv,"Endopiriform nucleus, ventral part",7584,0.9728,0.9728,1.0,7795.95,7795.95,3926,3658,0.4863,0.4865,8072.48,7519.5
+idisco_brain10,Naive+Pup,7.0,579,ec,external capsule,7547,0.8756,0.8756,1.0,8619.6,8619.6,3657,3890,0.439,0.4365,8330.0,8910.84
+idisco_brain10,Naive+Pup,7.0,101,VCO,Ventral cochlear nucleus,7521,1.0176,1.0176,1.0,7391.19,7391.19,3950,3571,0.5097,0.5078,7749.37,7031.69
+idisco_brain10,Naive+Pup,7.0,445,SPVO,"Spinal nucleus of the trigeminal, oral part",7433,0.9997,0.9997,1.0,7435.56,7435.56,1169,6264,0.4987,0.501,2344.08,12504.16
+idisco_brain10,Naive+Pup,7.0,223,ARH,Arcuate hypothalamic nucleus,7428,0.2863,0.2863,1.0,25942.26,25942.26,4062,3366,0.1419,0.1444,28624.53,23306.72
+idisco_brain10,Naive+Pup,7.0,1127,TEa2/3,"Temporal association areas, layer 2/3",7419,0.4437,0.6999,0.634,16720.05,10599.75,6060,1359,0.3517,0.092,17231.97,14764.22
+idisco_brain10,Naive+Pup,7.0,196,AOBgr,"Accessory olfactory bulb, granular layer",7412,0.2204,0.2204,1.0,33626.43,33626.43,5303,2109,0.1102,0.1103,48133.88,19129.25
+idisco_brain10,Naive+Pup,7.0,202,MV,Medial vestibular nucleus,7390,1.8177,1.8177,1.0,4065.68,4065.68,3471,3919,0.9093,0.9084,3817.24,4314.37
+idisco_brain10,Naive+Pup,7.0,772,ACAv5,"Anterior cingulate area, ventral part, layer 5",7308,1.0024,1.0024,1.0,7290.57,7290.57,4075,3233,0.5042,0.4982,8082.56,6489.12
+idisco_brain10,Naive+Pup,7.0,484682516,ccb,"corpus callosum, body",7278,3.0413,3.0413,1.0,2393.06,2393.06,3237,4041,1.5174,1.5239,2133.27,2651.74
+idisco_brain10,Naive+Pup,7.0,327,BMAa,"Basomedial amygdalar nucleus, anterior part",7142,0.7681,0.7681,1.0,9298.15,9298.15,3410,3732,0.384,0.3842,8881.29,9714.8
+idisco_brain10,Naive+Pup,7.0,596,NDB,Diagonal band nucleus,6897,0.7388,0.7388,1.0,9336.04,9336.04,3391,3506,0.3666,0.3721,9248.84,9421.96
+idisco_brain10,Naive+Pup,7.0,120,AIp1,"Agranular insular area, posterior part, layer 1",6863,0.2848,0.4228,0.6737,24095.23,16231.78,6057,806,0.211,0.0739,28712.54,10910.32
+idisco_brain10,Naive+Pup,7.0,523,MPO,Medial preoptic area,6844,0.557,0.557,1.0,12288.29,12288.29,2718,4126,0.2788,0.2781,9747.39,14835.89
+idisco_brain10,Naive+Pup,7.0,946,PH,Posterior hypothalamic nucleus,6756,0.707,0.707,1.0,9555.24,9555.24,3364,3392,0.3521,0.3549,9553.85,9556.61
+idisco_brain10,Naive+Pup,7.0,844,MOp6a,"Primary motor area, Layer 6a",6559,2.8761,2.8761,1.0,2280.5,2280.5,3685,2874,1.438,1.4382,2562.67,1998.37
+idisco_brain10,Naive+Pup,7.0,117,och,optic chiasm,6532,0.3068,0.3068,1.0,21293.13,21293.13,2750,3782,0.1521,0.1547,18084.67,24446.82
+idisco_brain10,Naive+Pup,7.0,889,SSp-n6a,"Primary somatosensory area, nose, layer 6a",6523,0.8049,0.8049,1.0,8104.36,8104.36,2320,4203,0.4023,0.4025,5766.44,10441.02
+idisco_brain10,Naive+Pup,7.0,940,cing,cingulum bundle,6479,1.2644,1.2644,1.0,5124.14,5124.14,3994,2485,0.6312,0.6332,6327.29,3924.68
+idisco_brain10,Naive+Pup,7.0,258,LSr,"Lateral septal nucleus, rostral (rostroventral) part",6415,1.881,1.881,1.0,3410.45,3410.45,3628,2787,0.9392,0.9417,3862.72,2959.38
+idisco_brain10,Naive+Pup,7.0,1106,VISC2/3,"Visceral area, layer 2/3",6349,0.2836,0.5399,0.5253,22385.19,11758.77,6293,56,0.2689,0.0148,23406.29,3792.59
+idisco_brain10,Naive+Pup,7.0,6,int,internal capsule,6321,2.0995,2.0995,1.0,3010.76,3010.76,2575,3746,1.05,1.0495,2452.45,3569.32
+idisco_brain10,Naive+Pup,7.0,190,py,pyramid,6289,0.5605,0.5605,1.0,11220.03,11220.03,2203,4086,0.2802,0.2803,7862.15,14576.59
+idisco_brain10,Naive+Pup,7.0,131,LA,Lateral amygdalar nucleus,6233,0.8387,0.8387,1.0,7431.3,7431.3,3660,2573,0.4186,0.4201,8743.23,6124.14
+idisco_brain10,Naive+Pup,7.0,515,MPN,Medial preoptic nucleus,6180,0.4046,0.4046,1.0,15273.4,15273.4,2608,3572,0.2011,0.2035,12966.05,17554.17
+idisco_brain10,Naive+Pup,7.0,969,ORBvl1,"Orbital area, ventrolateral part, layer 1",6140,0.3858,0.3858,1.0,15913.82,15913.82,2621,3519,0.1927,0.1931,13600.13,18222.83
+idisco_brain10,Naive+Pup,7.0,234,TEa4,"Temporal association areas, layer 4",6094,0.2154,0.3121,0.6901,28292.78,19524.23,4611,1483,0.1562,0.0592,29522.21,25049.35
+idisco_brain10,Naive+Pup,7.0,211,ACAd2/3,"Anterior cingulate area, dorsal part, layer 2/3",6019,0.5911,0.6109,0.9675,10183.09,9852.58,4113,1906,0.2985,0.2926,13779.62,6514.15
+idisco_brain10,Naive+Pup,7.0,902,VISpl5,"Posterolateral visual area, layer 5",6015,0.2431,0.2431,1.0,24740.36,24740.36,2486,3529,0.1217,0.1215,20432.0,29056.48
+idisco_brain10,Naive+Pup,7.0,988,ECT5,Ectorhinal area/Layer 5,5976,0.303,0.5291,0.5726,19723.79,11294.78,5466,510,0.2647,0.0383,20648.33,13327.89
+idisco_brain10,Naive+Pup,7.0,412,ORBl2/3,"Orbital area, lateral part, layer 2/3",5936,0.6214,0.6214,1.0,9552.77,9552.77,3036,2900,0.3108,0.3106,9769.91,9335.55
+idisco_brain10,Naive+Pup,7.0,334,BMAp,"Basomedial amygdalar nucleus, posterior part",5803,0.7173,0.7173,1.0,8089.74,8089.74,3279,2524,0.3585,0.3588,9146.84,7033.7
+idisco_brain10,Naive+Pup,7.0,620,ORBm5,"Orbital area, medial part, layer 5",5793,0.4716,0.4716,1.0,12283.06,12283.06,2981,2812,0.2359,0.2357,12634.7,11931.05
+idisco_brain10,Naive+Pup,7.0,1121,ENTl1,"Entorhinal area, lateral part, layer 1",5766,0.5886,0.9812,0.5999,9795.71,5876.74,4608,1158,0.4903,0.0983,9398.09,11778.77
+idisco_brain10,Naive+Pup,7.0,600,AUDd2/3,"Dorsal auditory area, layer 2/3",5614,0.2954,0.3275,0.9022,19003.33,17144.44,3932,1682,0.164,0.1314,23975.61,12798.48
+idisco_brain10,Naive+Pup,7.0,973,VISl2/3,"Lateral visual area, layer 2/3",5612,0.2885,0.3015,0.9568,19452.34,18611.67,3219,2393,0.1506,0.1379,21373.17,17354.33
+idisco_brain10,Naive+Pup,7.0,919,ACAd6a,"Anterior cingulate area, dorsal part, layer 6a",5598,0.7001,0.7001,1.0,7996.43,7996.43,3567,2031,0.3499,0.3502,10195.07,5799.75
+idisco_brain10,Naive+Pup,7.0,26,SCdg,"Superior colliculus, motor related, deep gray layer",5570,1.195,1.195,1.0,4660.91,4660.91,2877,2693,0.5964,0.5986,4823.89,4498.53
+idisco_brain10,Naive+Pup,7.0,434,RSPd2/3,"Retrosplenial area, dorsal part, layer 2/3",5555,0.3401,0.9739,0.3492,16332.98,5703.83,3027,2528,0.1923,0.1478,15743.84,17099.13
+idisco_brain10,Naive+Pup,7.0,803,PAL,Pallidum,5522,1.1294,1.1294,1.0,4889.5,4889.5,2454,3068,0.5638,0.5656,4352.63,5424.69
+idisco_brain10,Naive+Pup,7.0,312782632,VISpor1,"Postrhinal area, layer 1",5501,0.2368,0.2504,0.9455,23235.48,21968.3,3942,1559,0.1251,0.1117,31512.37,13962.5
+idisco_brain10,Naive+Pup,7.0,187,GU5,"Gustatory areas, layer 5",5427,0.5447,0.5447,1.0,9963.51,9963.51,1264,4163,0.2725,0.2722,4638.27,15295.48
+idisco_brain10,Naive+Pup,7.0,590,RSPv6a,"Retrosplenial area, ventral part, layer 6a",5413,0.659,0.659,1.0,8214.16,8214.16,2685,2728,0.3292,0.3298,8156.06,8272.15
+idisco_brain10,Naive+Pup,7.0,603,fi,fimbria,5407,1.5146,1.5146,1.0,3569.9,3569.9,3955,1452,0.7572,0.7574,5222.85,1917.19
+idisco_brain10,Naive+Pup,7.0,311,BLAp,"Basolateral amygdalar nucleus, posterior part",5351,0.7111,0.7111,1.0,7524.7,7524.7,2747,2604,0.3557,0.3554,7722.73,7326.5
+idisco_brain10,Naive+Pup,7.0,906,RSPagl6a,"Retrosplenial area, lateral agranular part, layer 6a",5344,0.4107,0.4107,1.0,13010.84,13010.84,2658,2686,0.2055,0.2053,12936.27,13085.48
+idisco_brain10,Naive+Pup,7.0,830,DMH,Dorsomedial nucleus of the hypothalamus,5280,0.3761,0.3761,1.0,14040.22,14040.22,2705,2575,0.1861,0.1899,14533.24,13557.09
+idisco_brain10,Naive+Pup,7.0,981,SSp-bfd1,"Primary somatosensory area, barrel field, layer 1",5271,0.4543,0.8388,0.5416,11601.35,6283.65,5269,2,0.4194,0.035,12563.93,57.19
+idisco_brain10,Naive+Pup,7.0,1102,SSp-m6a,"Primary somatosensory area, mouth, layer 6a",5266,1.6517,1.6517,1.0,3188.31,3188.31,2384,2882,0.8261,0.8256,2885.87,3490.95
+idisco_brain10,Naive+Pup,7.0,996,AId1,"Agranular insular area, dorsal part, layer 1",5256,0.4605,0.4605,1.0,11413.29,11413.29,4442,814,0.2303,0.2302,19284.22,3536.49
+idisco_brain10,Naive+Pup,7.0,965,RSPagl2/3,"Retrosplenial area, lateral agranular part, layer 2/3",5238,0.2931,0.6696,0.4377,17869.51,7822.11,2936,2302,0.1831,0.11,16036.87,20918.36
+idisco_brain10,Naive+Pup,7.0,900,aco,"anterior commissure, olfactory limb",5226,0.7601,0.7601,1.0,6875.75,6875.75,2420,2806,0.3795,0.3805,6376.02,7374.2
+idisco_brain10,Naive+Pup,7.0,697,ml,medial lemniscus,5149,0.6646,0.6646,1.0,7747.77,7747.77,1977,3172,0.3324,0.3322,5948.1,9548.37
+idisco_brain10,Naive+Pup,7.0,797,ZI,Zona incerta,5133,1.5595,1.5595,1.0,3291.51,3291.51,1781,3352,0.7795,0.78,2284.8,4297.61
+idisco_brain10,Naive+Pup,7.0,559,CEAm,"Central amygdalar nucleus, medial part",5042,0.7483,0.7483,1.0,6737.97,6737.97,2802,2240,0.3744,0.3739,7484.16,5990.81
+idisco_brain10,Naive+Pup,7.0,320,MOp1,"Primary motor area, Layer 1",4986,0.7564,1.3299,0.5688,6591.56,3749.05,3322,1664,0.4693,0.2871,7078.2,5796.02
+idisco_brain10,Naive+Pup,7.0,125,opt,optic tract,4937,0.6992,0.6992,1.0,7060.9,7060.9,1916,3021,0.3496,0.3496,5480.4,8641.46
+idisco_brain10,Naive+Pup,7.0,251,AUDp2/3,"Primary auditory area, layer 2/3",4933,0.2983,0.4713,0.6328,16538.08,10465.82,4512,421,0.2356,0.0627,19149.07,6719.2
+idisco_brain10,Naive+Pup,7.0,954,AUDp6a,"Primary auditory area, layer 6a",4925,0.2977,0.2982,0.9983,16542.46,16513.86,2730,2195,0.1492,0.1485,18297.2,14779.59
+idisco_brain10,Naive+Pup,7.0,863,rust,rubrospinal tract,4917,0.5691,0.5691,1.0,8640.05,8640.05,2359,2558,0.2852,0.2839,8270.39,9011.5
+idisco_brain10,Naive+Pup,7.0,977,ECT6a,Ectorhinal area/Layer 6a,4853,0.347,0.39,0.8898,13983.7,12442.59,3354,1499,0.1953,0.1518,17176.6,9876.06
+idisco_brain10,Naive+Pup,7.0,704,AIv1,"Agranular insular area, ventral part, layer 1",4838,0.2506,0.2506,1.0,19308.56,19308.56,2769,2069,0.1255,0.1251,22069.24,16539.6
+idisco_brain10,Naive+Pup,7.0,711,CU,Cuneate nucleus,4751,0.3335,0.3335,1.0,14247.21,14247.21,2430,2321,0.1669,0.1665,14556.35,13937.32
+idisco_brain10,Naive+Pup,7.0,84,PL6a,"Prelimbic area, layer 6a",4692,0.4635,0.4635,1.0,10123.32,10123.32,2722,1970,0.2315,0.232,11758.89,8491.38
+idisco_brain10,Naive+Pup,7.0,7,PSV,Principal sensory nucleus of the trigeminal,4595,1.0989,1.0989,1.0,4181.61,4181.61,1093,3502,0.5476,0.5513,1996.06,6352.47
+idisco_brain10,Naive+Pup,7.0,834,SCzo,"Superior colliculus, zonal layer",4592,0.3633,0.3633,1.0,12639.26,12639.26,2144,2448,0.1808,0.1825,11859.64,13411.4
+idisco_brain10,Naive+Pup,7.0,269,VISpl2/3,"Posterolateral visual area, layer 2/3",4571,0.2085,0.2085,1.0,21928.19,21928.19,2154,2417,0.1042,0.1042,20671.17,23184.65
+idisco_brain10,Naive+Pup,7.0,129,V3,third ventricle,4540,0.9,0.9,1.0,5044.18,5044.18,2105,2435,0.4334,0.4667,4857.4,5217.62
+idisco_brain10,Naive+Pup,7.0,573,VISl4,"Lateral visual area, layer 4",4512,0.179,0.1792,0.9986,25206.7,25171.55,2388,2124,0.0896,0.0894,26639.71,23769.19
+idisco_brain10,Naive+Pup,7.0,512,CB,Cerebellum,4496,0.8248,0.8248,1.0,5451.04,5451.04,2395,2101,0.4115,0.4133,5819.73,5083.9
+idisco_brain10,Naive+Pup,7.0,612,NLL,Nucleus of the lateral lemniscus,4482,0.7239,0.7239,1.0,6191.68,6191.68,1781,2701,0.3617,0.3622,4924.14,7457.46
+idisco_brain10,Naive+Pup,7.0,597,TTd,"Taenia tecta, dorsal part",4461,0.7246,0.7246,1.0,6156.42,6156.42,2223,2238,0.3603,0.3643,6170.18,6142.81
+idisco_brain10,Naive+Pup,7.0,658,ll,lateral lemniscus,4440,0.8337,0.8337,1.0,5325.94,5325.94,2172,2268,0.4167,0.417,5212.34,5439.46
+idisco_brain10,Naive+Pup,7.0,589508447,HATA,Hippocampo-amygdalar transition area,4438,0.4218,0.4218,1.0,10522.04,10522.04,2030,2408,0.2111,0.2107,9618.0,11427.55
+idisco_brain10,Naive+Pup,7.0,448,ORBl1,"Orbital area, lateral part, layer 1",4378,0.3751,0.3751,1.0,11671.26,11671.26,2069,2309,0.1878,0.1873,11014.47,12330.08
+idisco_brain10,Naive+Pup,7.0,225,SPIV,Spinal vestibular nucleus,4357,0.7489,0.7489,1.0,5818.18,5818.18,2287,2070,0.3743,0.3746,6110.89,5525.76
+idisco_brain10,Naive+Pup,7.0,924,cpd,cerebal peduncle,4340,0.8823,0.8823,1.0,4918.89,4918.89,2104,2236,0.441,0.4413,4771.14,5066.53
+idisco_brain10,Naive+Pup,7.0,583,CLA,Claustrum,4325,0.5513,0.5513,1.0,7845.14,7845.14,1354,2971,0.276,0.2753,4905.52,10792.6
+idisco_brain10,Naive+Pup,7.0,1107,MDRNv,"Medullary reticular nucleus, ventral part",4317,0.9394,0.9394,1.0,4595.38,4595.38,1537,2780,0.4698,0.4696,3271.3,5920.21
+idisco_brain10,Naive+Pup,7.0,252,AUDd5,"Dorsal auditory area, layer 5",4306,0.3428,0.3429,0.9999,12559.66,12558.51,1740,2566,0.1717,0.1712,10136.54,14989.41
+idisco_brain10,Naive+Pup,7.0,520,AUDv6a,"Ventral auditory area, layer 6a",4257,0.2547,0.2829,0.9002,16716.65,15049.05,2747,1510,0.1417,0.113,19389.88,13364.68
+idisco_brain10,Naive+Pup,7.0,867,PB,Parabrachial nucleus,4250,0.946,0.946,1.0,4492.6,4492.6,2321,1929,0.4728,0.4733,4909.57,4076.07
+idisco_brain10,Naive+Pup,7.0,484682512,scwm,supra-callosal cerebral white matter,4224,1.0723,1.0723,1.0,3939.27,3939.27,1847,2377,0.5339,0.5384,3459.31,4415.27
+idisco_brain10,Naive+Pup,7.0,381,SNr,"Substantia nigra, reticular part",4199,1.5481,1.5481,1.0,2712.31,2712.31,1318,2881,0.774,0.7741,1702.88,3721.55
+idisco_brain10,Naive+Pup,7.0,816,AUDp4,"Primary auditory area, layer 4",4169,0.1668,0.2347,0.7104,25001.5,17760.5,3712,457,0.1174,0.0494,31625.13,9255.7
+idisco_brain10,Naive+Pup,7.0,632,DG-sg,"Dentate gyrus, granule cell layer",4099,1.6022,1.6022,1.0,2558.3,2558.3,1907,2192,0.8017,0.8006,2378.83,2738.02
+idisco_brain10,Naive+Pup,7.0,312782648,VISpor6a,"Postrhinal area, layer 6a",4087,0.1803,0.1803,1.0,22664.24,22664.24,2347,1740,0.0902,0.0901,26010.04,19313.22
+idisco_brain10,Naive+Pup,7.0,78,mcp,middle cerebellar peduncle,4081,1.0923,1.0923,1.0,3736.0,3736.0,2265,1816,0.5466,0.5457,4143.85,3327.53
+idisco_brain10,Naive+Pup,7.0,303,BLAa,"Basolateral amygdalar nucleus, anterior part",4023,0.7704,0.7704,1.0,5222.03,5222.03,1826,2197,0.3853,0.3851,4738.82,5705.57
+idisco_brain10,Naive+Pup,7.0,565,VISpm5,"posteromedial visual area, layer 5",3956,0.2624,0.2855,0.9191,15074.07,13854.12,2505,1451,0.1425,0.12,17582.8,12094.82
+idisco_brain10,Naive+Pup,7.0,898,PCG,Pontine central gray,3925,0.5434,0.5434,1.0,7223.37,7223.37,1844,2081,0.2711,0.2723,6802.07,7642.83
+idisco_brain10,Naive+Pup,7.0,266,LSv,"Lateral septal nucleus, ventral part",3917,0.6076,0.6076,1.0,6446.74,6446.74,2023,1894,0.3035,0.3041,6665.23,6228.66
+idisco_brain10,Naive+Pup,7.0,1022,GPe,"Globus pallidus, external segment",3909,1.5643,1.5643,1.0,2498.91,2498.91,1603,2306,0.7816,0.7827,2050.94,2946.26
+idisco_brain10,Naive+Pup,7.0,1004,PMv,Ventral premammillary nucleus,3891,0.1958,0.1958,1.0,19877.39,19877.39,1411,2480,0.0979,0.0978,14411.75,25346.53
+idisco_brain10,Naive+Pup,7.0,1128,SSp-ll5,"Primary somatosensory area, lower limb, layer 5",3838,0.5556,0.5557,0.9998,6908.12,6906.76,1518,2320,0.278,0.2776,5460.43,8358.01
+idisco_brain10,Naive+Pup,7.0,204,AOBmi,"Accessory olfactory bulb, mitral layer",3835,0.2766,0.2766,1.0,13862.75,13862.75,1389,2446,0.1381,0.1385,10054.97,17660.65
+idisco_brain10,Naive+Pup,7.0,613,VISl5,"Lateral visual area, layer 5",3835,0.3142,0.3142,1.0,12204.87,12204.87,1719,2116,0.157,0.1572,10949.04,13458.95
+idisco_brain10,Naive+Pup,7.0,442,RSPd1,"Retrosplenial area, dorsal part, layer 1",3789,0.322,0.8276,0.3891,11766.51,4578.07,2020,1769,0.1691,0.1529,11942.73,11571.55
+idisco_brain10,Naive+Pup,7.0,773,XII,Hypoglossal nucleus,3778,0.2814,0.2814,1.0,13427.67,13427.67,1828,1950,0.1416,0.1397,12905.9,13956.61
+idisco_brain10,Naive+Pup,7.0,1123,icp,inferior cerebellar peduncle,3773,0.7226,0.7226,1.0,5221.69,5221.69,1521,2252,0.3619,0.3607,4203.29,6243.36
+idisco_brain10,Naive+Pup,7.0,542,RSPv1,"Retrosplenial area, ventral part, layer 1",3771,0.8967,0.9464,0.9475,4205.48,3984.68,1485,2286,0.441,0.4557,3367.23,5016.77
+idisco_brain10,Naive+Pup,7.0,827,ILA5,"Infralimbic area, layer 5",3768,0.3343,0.3343,1.0,11271.95,11271.95,2258,1510,0.1674,0.1669,13491.92,9046.15
+idisco_brain10,Naive+Pup,7.0,153,V4r,lateral recess,3763,0.4633,0.4633,1.0,8121.67,8121.67,1857,1906,0.2316,0.2318,8019.43,8223.83
+idisco_brain10,Naive+Pup,7.0,857,VISC6a,"Visceral area, layer 6a",3705,0.5362,0.5362,1.0,6909.69,6909.69,1460,2245,0.2671,0.2691,5465.61,8343.3
+idisco_brain10,Naive+Pup,7.0,783,AId6a,"Agranular insular area, dorsal part, layer 6a",3703,0.7813,0.7813,1.0,4739.65,4739.65,1533,2170,0.3907,0.3906,3923.54,5556.09
+idisco_brain10,Naive+Pup,7.0,114,SOCl,"Superior olivary complex, lateral part",3551,0.3384,0.3384,1.0,10494.76,10494.76,1959,1592,0.1694,0.1689,11562.85,9423.6
+idisco_brain10,Naive+Pup,7.0,484682524,ar,auditory radiation,3538,0.409,0.409,1.0,8651.36,8651.36,1613,1925,0.2057,0.2033,7841.4,9471.09
+idisco_brain10,Naive+Pup,7.0,538,lotd,dorsal limb,3526,0.157,0.157,1.0,22458.6,22458.6,2151,1375,0.0785,0.0785,27412.19,17508.95
+idisco_brain10,Naive+Pup,7.0,314,AIp6a,"Agranular insular area, posterior part, layer 6a",3513,0.4359,0.4359,1.0,8058.49,8058.49,1392,2121,0.2181,0.2178,6382.12,9737.03
+idisco_brain10,Naive+Pup,7.0,990,AUDv4,"Ventral auditory area, layer 4",3497,0.107,0.214,0.4999,32696.57,16344.7,3497,0,0.1067,0.0002,32758.78,0.0
+idisco_brain10,Naive+Pup,7.0,97,TEa1,"Temporal association areas, layer 1",3480,0.3188,0.5313,0.5999,10917.11,6549.43,3231,249,0.2674,0.0514,12084.15,4845.24
+idisco_brain10,Naive+Pup,7.0,96,DCO,Dorsal cochlear nucleus,3471,0.6113,0.6113,1.0,5678.09,5678.09,1389,2082,0.306,0.3053,4539.22,6819.59
+idisco_brain10,Naive+Pup,7.0,450,SSp-ul1,"Primary somatosensory area, upper limb, layer 1",3456,0.2082,0.4619,0.4507,16601.67,7482.04,3455,1,0.2051,0.003,16842.11,329.9
+idisco_brain10,Naive+Pup,7.0,180,GU2/3,"Gustatory areas, layer 2/3",3427,0.3948,0.4021,0.9819,8680.07,8522.56,2273,1154,0.2011,0.1937,11303.19,5957.09
+idisco_brain10,Naive+Pup,7.0,577,SSp-ul4,"Primary somatosensory area, upper limb, layer 4",3424,0.4926,0.5233,0.9413,6951.18,6543.33,2676,748,0.2616,0.2309,10227.77,3238.97
+idisco_brain10,Naive+Pup,7.0,226,LPO,Lateral preoptic area,3387,0.555,0.555,1.0,6102.87,6102.87,1339,2048,0.2773,0.2777,4829.3,7374.37
+idisco_brain10,Naive+Pup,7.0,484682508,APr,Area prostriata,3338,0.3225,0.3225,1.0,10350.39,10350.39,1170,2168,0.1611,0.1614,7262.85,13431.95
+idisco_brain10,Naive+Pup,7.0,755,AUDv2/3,"Ventral auditory area, layer 2/3",3330,0.1943,0.3863,0.5031,17134.59,8620.66,3330,0,0.1943,0.0,17134.59,0.0
+idisco_brain10,Naive+Pup,7.0,1052,PPN,Pedunculopontine nucleus,3310,0.8904,0.8904,1.0,3717.34,3717.34,1774,1536,0.4453,0.4451,3984.0,3450.59
+idisco_brain10,Naive+Pup,7.0,427,ECT2/3,Ectorhinal area/Layer 2/3,3283,0.241,0.4757,0.5066,13622.41,6901.36,3225,58,0.2367,0.0043,13627.36,13352.52
+idisco_brain10,Naive+Pup,7.0,182305697,SSp-un2/3,"Primary somatosensory area, unassigned, layer 2/3",3186,0.1788,0.3313,0.5398,17814.43,9615.85,3094,92,0.1654,0.0135,18707.23,6838.56
+idisco_brain10,Naive+Pup,7.0,304,PL2/3,"Prelimbic area, layer 2/3",3173,0.3557,0.4189,0.8491,8919.97,7574.2,2194,979,0.1774,0.1783,12367.1,5490.36
+idisco_brain10,Naive+Pup,7.0,897,VISC1,"Visceral area, layer 1",3144,0.1723,0.3385,0.5092,18242.61,9288.46,3144,0,0.1716,0.0008,18324.01,0.0
+idisco_brain10,Naive+Pup,7.0,791,AUDpo5,"Posterior auditory area, layer 5",3140,0.1814,0.1814,1.0,17310.71,17310.71,1451,1689,0.0907,0.0907,16000.0,18621.19
+idisco_brain10,Naive+Pup,7.0,625,SSp-ul5,"Primary somatosensory area, upper limb, layer 5",3129,0.7902,0.7918,0.998,3959.66,3951.69,1587,1542,0.3956,0.3946,4011.37,3907.82
+idisco_brain10,Naive+Pup,7.0,149,PVT,Paraventricular nucleus of the thalamus,3119,0.4442,0.4442,1.0,7021.32,7021.32,1539,1580,0.2171,0.2271,7087.57,6957.96
+idisco_brain10,Naive+Pup,7.0,549,TH,Thalamus,3110,0.9193,0.9193,1.0,3383.08,3383.08,1371,1739,0.4592,0.46,2985.4,3780.05
+idisco_brain10,Naive+Pup,7.0,312782608,VISrl2/3,"Rostrolateral area, layer 2/3",3084,0.1379,0.2757,0.5001,22363.02,11184.04,3084,0,0.1379,0.0,22363.02,0.0
+idisco_brain10,Naive+Pup,7.0,296,ACAv2/3,"Anterior cingulate area, ventral part, layer 2/3",2970,0.5094,0.5094,1.0,5830.5,5830.5,2345,625,0.2475,0.2619,9473.55,2386.78
+idisco_brain10,Naive+Pup,7.0,527,AUDd1,"Dorsal auditory area, layer 1",2935,0.152,0.1968,0.772,19313.18,14910.3,2774,161,0.0981,0.0538,28270.06,2990.13
+idisco_brain10,Naive+Pup,7.0,312782554,VISa2/3,"Anterior area, layer 2/3",2886,0.181,0.4264,0.4245,15944.75,6768.94,2886,0,0.181,0.0,15944.75,0.0
+idisco_brain10,Naive+Pup,7.0,169,PRP,Nucleus prepositus,2878,0.2406,0.2406,1.0,11962.07,11962.07,1434,1444,0.1199,0.1207,11962.46,11961.69
+idisco_brain10,Naive+Pup,7.0,1069,PPY,Parapyramidal nucleus,2875,0.0947,0.0947,1.0,30373.06,30373.06,1061,1814,0.0474,0.0473,22403.17,38353.49
+idisco_brain10,Naive+Pup,7.0,703,CTXsp,Cortical subplate,2871,0.3743,0.3743,1.0,7670.38,7670.38,1473,1398,0.1873,0.187,7864.52,7475.94
+idisco_brain10,Naive+Pup,7.0,38,PVH,Paraventricular hypothalamic nucleus,2828,0.1887,0.1887,1.0,14987.74,14987.74,1523,1305,0.0928,0.0959,16412.19,13609.26
+idisco_brain10,Naive+Pup,7.0,643,AUDpo2/3,"Posterior auditory area, layer 2/3",2800,0.1408,0.1465,0.961,19886.81,19110.59,1753,1047,0.0733,0.0675,23926.64,15503.93
+idisco_brain10,Naive+Pup,7.0,638,GU6a,"Gustatory areas, layer 6a",2737,0.4386,0.4386,1.0,6240.84,6240.84,824,1913,0.2199,0.2187,3747.58,8747.64
+idisco_brain10,Naive+Pup,7.0,272,AVPV,Anteroventral periventricular nucleus,2715,0.183,0.183,1.0,14837.33,14837.33,1436,1279,0.0903,0.0927,15908.6,13794.41
+idisco_brain10,Naive+Pup,7.0,888,PERI2/3,"Perirhinal area, layer 2/3",2707,0.1732,0.3329,0.5204,15626.23,8131.8,2625,82,0.1663,0.0069,15780.57,11900.23
+idisco_brain10,Naive+Pup,7.0,478,SSp-ll6a,"Primary somatosensory area, lower limb, layer 6a",2703,0.5277,0.5277,1.0,5122.5,5122.5,1524,1179,0.2639,0.2638,5775.12,4469.61
+idisco_brain10,Naive+Pup,7.0,113,SSp-ll2/3,"Primary somatosensory area, lower limb, layer 2/3",2698,0.2769,0.6466,0.4282,9745.02,4172.64,2491,207,0.2344,0.0425,10628.27,4872.38
+idisco_brain10,Naive+Pup,7.0,1089,HPF,Hippocampal formation,2689,0.4211,0.4211,1.0,6385.99,6385.99,1372,1317,0.2102,0.2109,6528.48,6244.02
+idisco_brain10,Naive+Pup,7.0,1094,SSp-ll4,"Primary somatosensory area, lower limb, layer 4",2687,0.2478,0.273,0.9075,10844.93,9841.36,1717,970,0.1367,0.1111,12561.5,8732.59
+idisco_brain10,Naive+Pup,7.0,986,ccs,"corpus callosum, splenium",2677,0.7468,0.7468,1.0,3584.79,3584.79,1563,1114,0.3721,0.3746,4200.03,2973.64
+idisco_brain10,Naive+Pup,7.0,23,AAA,Anterior amygdalar area,2675,0.4946,0.4946,1.0,5408.82,5408.82,1052,1623,0.2471,0.2475,4257.22,6558.82
+idisco_brain10,Naive+Pup,7.0,215,APN,Anterior pretectal nucleus,2653,1.276,1.276,1.0,2079.1,2079.1,1434,1219,0.6383,0.6378,2246.66,1911.41
+idisco_brain10,Naive+Pup,7.0,312782640,VISpor4,"Postrhinal area, layer 4",2623,0.0605,0.0605,1.0,43355.37,43355.37,1381,1242,0.0302,0.0302,45652.89,41057.85
+idisco_brain10,Naive+Pup,7.0,749,VTA,Ventral tegmental area,2607,0.4276,0.4276,1.0,6097.13,6097.13,715,1892,0.2138,0.2138,3344.3,8850.17
+idisco_brain10,Naive+Pup,7.0,814,DP,Dorsal peduncular area,2596,0.5018,0.5018,1.0,5173.25,5173.25,1521,1075,0.2501,0.2517,6080.58,4271.43
+idisco_brain10,Naive+Pup,7.0,1010,VISC4,"Visceral area, layer 4",2565,0.1169,0.1825,0.6408,21937.73,14058.41,2460,105,0.0913,0.0256,26931.24,4105.07
+idisco_brain10,Naive+Pup,7.0,173,RCH,Retrochiasmatic area,2562,0.1476,0.1476,1.0,17352.95,17352.95,910,1652,0.0739,0.0737,12307.69,22414.25
+idisco_brain10,Naive+Pup,7.0,484,ORBm1,"Orbital area, medial part, layer 1",2554,0.4212,0.4212,1.0,6064.26,6064.03,1532,1022,0.2056,0.2156,7452.15,4740.74
+idisco_brain10,Naive+Pup,7.0,945,SSp-ul6a,"Primary somatosensory area, upper limb, layer 6a",2531,0.9411,0.9411,1.0,2689.47,2689.47,1362,1169,0.4705,0.4705,2894.5,2484.43
+idisco_brain10,Naive+Pup,7.0,362,MD,Mediodorsal nucleus of thalamus,2530,1.3781,1.3781,1.0,1835.87,1835.87,883,1647,0.6888,0.6893,1281.92,2389.45
+idisco_brain10,Naive+Pup,7.0,642,NTB,Nucleus of the trapezoid body,2510,0.1546,0.1546,1.0,16234.46,16234.46,622,1888,0.0773,0.0773,8042.02,24435.19
+idisco_brain10,Naive+Pup,7.0,312782582,VISli2/3,"Laterointermediate area, layer 2/3",2495,0.1172,0.1172,1.0,21296.35,21296.35,1374,1121,0.0587,0.0584,23399.68,19182.89
+idisco_brain10,Naive+Pup,7.0,735,AUDp1,"Primary auditory area, layer 1",2468,0.2138,0.3785,0.5649,11541.98,6519.94,2356,112,0.1898,0.024,12410.21,4669.71
+idisco_brain10,Naive+Pup,7.0,451,BLAv,"Basolateral amygdalar nucleus, ventral part",2461,0.4187,0.4187,1.0,5877.89,5877.89,944,1517,0.2094,0.2093,4507.65,7249.16
+idisco_brain10,Naive+Pup,7.0,582,ORBm2/3,"Orbital area, medial part, layer 2/3",2449,0.3149,0.3149,1.0,7777.3,7777.3,1810,639,0.1582,0.1567,11438.73,4078.99
+idisco_brain10,Naive+Pup,7.0,41,VISpm2/3,"posteromedial visual area, layer 2/3",2428,0.1353,0.2933,0.4613,17945.72,8278.74,2118,310,0.1207,0.0146,17542.64,21287.55
+idisco_brain10,Naive+Pup,7.0,10704,DG-po,"Dentate gyrus, polymorph layer",2372,0.6844,0.6844,1.0,3465.94,3465.94,1123,1249,0.3425,0.3419,3278.68,3653.55
+idisco_brain10,Naive+Pup,7.0,312782590,VISli5,"Laterointermediate area, layer 5",2372,0.1483,0.1483,1.0,15998.31,15998.31,1027,1345,0.074,0.0743,13884.24,18103.05
+idisco_brain10,Naive+Pup,7.0,616,CUN,Cuneiform nucleus,2340,0.5511,0.5511,1.0,4245.86,4245.86,1243,1097,0.2755,0.2756,4511.54,3980.27
+idisco_brain10,Naive+Pup,7.0,679,CS,Superior central nucleus raphe,2336,0.599,0.599,1.0,3899.63,3899.63,790,1546,0.2967,0.3023,2662.73,5113.39
+idisco_brain10,Naive+Pup,7.0,576073704,PeF,Perifornical nucleus,2334,0.2145,0.2145,1.0,10881.12,10881.12,938,1396,0.107,0.1075,8762.52,12991.71
+idisco_brain10,Naive+Pup,7.0,839,DMX,Dorsal motor nucleus of the vagus nerve,2326,0.174,0.174,1.0,13364.22,13364.22,977,1349,0.087,0.087,11227.87,15500.18
+idisco_brain10,Naive+Pup,7.0,181,RE,Nucleus of reuniens,2323,0.4245,0.4245,1.0,5472.52,5472.52,949,1374,0.2103,0.2142,4512.0,6415.88
+idisco_brain10,Naive+Pup,7.0,145,V4,fourth ventricle,2264,0.5016,0.5016,1.0,4513.33,4513.33,1042,1222,0.2478,0.2538,4204.53,4814.87
+idisco_brain10,Naive+Pup,7.0,685,VM,Ventral medial nucleus of the thalamus,2235,0.9265,0.9265,1.0,2412.18,2412.18,426,1809,0.4629,0.4636,920.27,3901.73
+idisco_brain10,Naive+Pup,7.0,10671,ME,Median eminence,2226,0.0793,0.0793,1.0,28060.67,28060.67,1088,1138,0.0387,0.0406,28111.43,28012.31
+idisco_brain10,Naive+Pup,7.0,443,dhc,dorsal hippocampal commissure,2191,0.9536,0.9536,1.0,2297.51,2297.51,1389,802,0.476,0.4777,2918.35,1678.92
+idisco_brain10,Naive+Pup,7.0,171,PL1,"Prelimbic area, layer 1",2176,0.4008,0.5194,0.7718,5428.55,4189.65,1657,519,0.196,0.2048,8452.73,2534.03
+idisco_brain10,Naive+Pup,7.0,1054,ILA6a,"Infralimbic area, layer 6a",2171,0.2049,0.2049,1.0,10595.09,10595.09,1297,874,0.1024,0.1025,12663.31,8528.13
+idisco_brain10,Naive+Pup,7.0,126,PVp,"Periventricular hypothalamic nucleus, posterior part",2157,0.127,0.127,1.0,16988.43,16988.43,1139,1018,0.063,0.064,18092.83,15902.37
+idisco_brain10,Naive+Pup,7.0,312782566,VISa6a,"Anterior area, layer 6a",2107,0.2104,0.2229,0.9439,10014.7,9452.4,1065,1042,0.1116,0.0988,9546.22,10543.56
+idisco_brain10,Naive+Pup,7.0,671,RSPagl1,"Retrosplenial area, lateral agranular part, layer 1",2092,0.1943,0.5061,0.384,10764.43,4133.37,1214,878,0.1037,0.0906,11706.49,9686.61
+idisco_brain10,Naive+Pup,7.0,1111,SSp-tr5,"Primary somatosensory area, trunk, layer 5",2089,0.293,0.3532,0.8293,7130.83,5913.92,1122,967,0.1765,0.1165,6358.07,8301.54
+idisco_brain10,Naive+Pup,7.0,257,VISpm6a,"posteromedial visual area, layer 6a",2088,0.1509,0.151,0.9997,13834.97,13830.68,1096,992,0.0754,0.0756,14543.65,13128.21
+idisco_brain10,Naive+Pup,7.0,74,VISl6a,"Lateral visual area, layer 6a",2060,0.2072,0.2072,1.0,9942.68,9942.68,1137,923,0.1035,0.1037,10982.19,8904.43
+idisco_brain10,Naive+Pup,7.0,759,AUDpo4,"Posterior auditory area, layer 4",2054,0.0738,0.0745,0.9906,27833.16,27570.47,1146,908,0.0373,0.0365,30713.57,24887.37
+idisco_brain10,Naive+Pup,7.0,156,AUDd6a,"Dorsal auditory area, layer 6a",2044,0.1844,0.1844,1.0,11084.22,11084.22,793,1251,0.0923,0.0921,8594.75,13577.07
+idisco_brain10,Naive+Pup,7.0,678,AUDd4,"Dorsal auditory area, layer 4",2026,0.1292,0.1325,0.9755,15676.94,15292.37,1340,686,0.0661,0.0631,20274.23,10864.64
+idisco_brain10,Naive+Pup,7.0,810,ACAv6a,"Anterior cingulate area, ventral part, 6a",1994,0.3629,0.3629,1.0,5494.53,5494.53,1149,845,0.1812,0.1817,6339.86,4651.24
+idisco_brain10,Naive+Pup,7.0,841,tb,trapezoid body,1980,0.3006,0.3006,1.0,6586.96,6586.96,1206,774,0.1496,0.151,8060.15,5126.89
+idisco_brain10,Naive+Pup,7.0,440,ORBl6a,"Orbital area, lateral part, layer 6a",1962,0.4775,0.4775,1.0,4108.63,4108.63,1033,929,0.2387,0.2388,4327.83,3889.57
+idisco_brain10,Naive+Pup,7.0,750,VISpl1,"Posterolateral visual area, layer 1",1961,0.1893,0.1893,1.0,10359.39,10359.39,877,1084,0.0949,0.0944,9237.66,11487.99
+idisco_brain10,Naive+Pup,7.0,784,cst,corticospinal tract,1945,0.084,0.084,1.0,23146.15,23146.15,783,1162,0.042,0.042,18642.86,27646.1
+idisco_brain10,Naive+Pup,7.0,675,AIv6a,"Agranular insular area, ventral part, layer 6a",1938,0.1677,0.1677,1.0,11556.14,11556.14,852,1086,0.0842,0.0835,10114.64,13010.86
+idisco_brain10,Naive+Pup,7.0,312782562,VISa5,"Anterior area, layer 5",1930,0.1984,0.3549,0.559,9729.05,5438.3,1759,171,0.1775,0.0209,9912.48,8173.26
+idisco_brain10,Naive+Pup,7.0,1,TMv,"Tuberomammillary nucleus, ventral part",1929,0.1083,0.1083,1.0,17812.15,17812.15,871,1058,0.0542,0.0541,16073.82,19552.99
+idisco_brain10,Naive+Pup,7.0,36,GU1,"Gustatory areas, layer 1",1903,0.1771,0.1967,0.9002,10747.62,9675.25,1887,16,0.0978,0.0793,19292.01,201.89
+idisco_brain10,Naive+Pup,7.0,905,VISal2/3,"Anterolateral visual area, layer 2/3",1897,0.1396,0.1987,0.7025,13592.48,9549.16,1611,286,0.0996,0.0399,16170.64,7161.19
+idisco_brain10,Naive+Pup,7.0,525,SUM,Supramammillary nucleus,1895,0.2548,0.2548,1.0,7438.21,7438.21,1020,875,0.1267,0.1281,8051.31,6831.77
+idisco_brain10,Naive+Pup,7.0,433,VISam5,"Anteromedial visual area, layer 5",1880,0.1483,0.2272,0.6527,12677.27,8273.97,1636,244,0.1138,0.0345,14382.42,7062.87
+idisco_brain10,Naive+Pup,7.0,105,SOCm,"Superior olivary complex, medial part",1877,0.1956,0.1956,1.0,9597.95,9597.95,1074,803,0.098,0.0975,10953.94,8234.58
+idisco_brain10,Naive+Pup,7.0,558,SSp-n1,"Primary somatosensory area, nose, layer 1",1820,0.3174,0.4053,0.783,5734.26,4490.19,1784,36,0.2028,0.1146,8796.3,314.2
+idisco_brain10,Naive+Pup,7.0,233,VISal5,"Anterolateral visual area, layer 5",1813,0.2031,0.2033,0.9989,8927.6,8917.99,947,866,0.1018,0.1013,9305.7,8547.81
+idisco_brain10,Naive+Pup,7.0,1105,IA,Intercalated amygdalar nucleus,1813,0.1828,0.1828,1.0,9916.42,9916.42,739,1074,0.0916,0.0912,8066.86,11773.9
+idisco_brain10,Naive+Pup,7.0,162,LDT,Laterodorsal tegmental nucleus,1802,0.204,0.204,1.0,8834.69,8834.69,831,971,0.1021,0.1018,8137.09,9534.21
+idisco_brain10,Naive+Pup,7.0,1046,VISam6a,"Anteromedial visual area, layer 6a",1802,0.1358,0.136,0.9987,13269.82,13253.05,792,1010,0.0678,0.068,11681.95,14852.94
+idisco_brain10,Naive+Pup,7.0,910,ORBm6a,"Orbital area, medial part, layer 6a",1772,0.1864,0.1864,1.0,9505.32,9505.32,829,943,0.0932,0.0932,8894.55,10115.99
+idisco_brain10,Naive+Pup,7.0,608,ORBvl6a,"Orbital area, ventrolateral part, layer 6a",1755,0.2382,0.2382,1.0,7369.11,7369.11,854,901,0.119,0.1192,7176.47,7561.5
+idisco_brain10,Naive+Pup,7.0,9,SSp-tr6a,"Primary somatosensory area, trunk, layer 6a",1754,0.2325,0.2325,1.0,7545.61,7545.61,933,821,0.1162,0.1162,8027.96,7063.31
+idisco_brain10,Naive+Pup,7.0,214,RN,Red nucleus,1727,0.7882,0.7882,1.0,2191.15,2191.15,474,1253,0.3938,0.3943,1203.52,3177.56
+idisco_brain10,Naive+Pup,7.0,347,SBPV,Subparaventricular zone,1723,0.1095,0.1095,1.0,15735.16,15735.16,799,924,0.0541,0.0554,14779.19,16667.42
+idisco_brain10,Naive+Pup,7.0,786,TEa6b,"Temporal association areas, layer 6b",1718,0.0868,0.0868,1.0,19789.78,19789.78,889,829,0.0433,0.0435,20510.45,19071.17
+idisco_brain10,Naive+Pup,7.0,692,PERI5,"Perirhinal area, layer 5",1700,0.1044,0.1681,0.6213,16280.11,10115.28,1525,175,0.0841,0.0204,18141.26,8595.55
+idisco_brain10,Naive+Pup,7.0,188,AOBgl,"Accessory olfactory bulb, glomerular layer",1699,0.1545,0.1545,1.0,10998.99,10998.99,788,911,0.0773,0.0772,10192.4,11807.21
+idisco_brain10,Naive+Pup,7.0,118,PVi,"Periventricular hypothalamic nucleus, intermediate part",1691,0.2004,0.2004,1.0,8437.86,8437.86,874,817,0.0966,0.1038,9043.82,7873.51
+idisco_brain10,Naive+Pup,7.0,482,bic,brachium of the inferior colliculus,1675,0.2468,0.2468,1.0,6786.1,6786.1,509,1166,0.1247,0.1221,4080.67,9550.04
+idisco_brain10,Naive+Pup,7.0,133,PVpo,"Periventricular hypothalamic nucleus, preoptic part",1661,0.1431,0.1431,1.0,11607.77,11607.77,1001,660,0.0705,0.0725,14189.15,9097.57
+idisco_brain10,Naive+Pup,7.0,421,VISl1,"Lateral visual area, layer 1",1660,0.1585,0.1852,0.856,10470.09,8962.38,1080,580,0.0928,0.0657,11636.36,8823.39
+idisco_brain10,Naive+Pup,7.0,423,CA2,Field CA2,1649,0.4753,0.4753,1.0,3469.18,3469.18,1003,646,0.2379,0.2374,4216.22,2720.72
+idisco_brain10,Naive+Pup,7.0,956,fa,"corpus callosum, anterior forceps",1645,0.855,0.855,1.0,1924.08,1924.08,711,934,0.4271,0.4278,1664.62,2183.12
+idisco_brain10,Naive+Pup,7.0,998,FS,Fundus of striatum,1637,0.4318,0.4318,1.0,3791.41,3791.41,735,902,0.2161,0.2157,3401.79,4181.67
+idisco_brain10,Naive+Pup,7.0,564,MS,Medial septal nucleus,1634,0.4148,0.4148,1.0,3939.28,3939.28,838,796,0.2009,0.2139,4171.42,3721.26
+idisco_brain10,Naive+Pup,7.0,377,VISpl6a,"Posterolateral visual area, layer 6a",1624,0.1073,0.1073,1.0,15128.97,15128.97,714,910,0.0537,0.0536,13283.72,16979.59
+idisco_brain10,Naive+Pup,7.0,312782586,VISli4,"Laterointermediate area, layer 4",1622,0.0571,0.0571,1.0,28417.19,28417.19,844,778,0.0285,0.0285,29581.6,27253.42
+idisco_brain10,Naive+Pup,7.0,634,NPC,Nucleus of the posterior commissure,1617,0.2888,0.2888,1.0,5598.79,5598.79,692,925,0.144,0.1448,4806.08,6386.88
+idisco_brain10,Naive+Pup,7.0,305,VISp6b,"Primary visual area, layer 6b",1601,0.1663,0.1663,1.0,9626.46,9626.46,706,895,0.085,0.0813,8302.83,11011.15
+idisco_brain10,Naive+Pup,7.0,312782578,VISli1,"Laterointermediate area, layer 1",1592,0.0745,0.0747,0.9979,21369.13,21324.4,1038,554,0.0373,0.0372,27795.82,14910.01
+idisco_brain10,Naive+Pup,7.0,262,RT,Reticular nucleus of the thalamus,1588,1.4472,1.4472,1.0,1097.25,1097.25,569,1019,0.7235,0.7238,786.45,1407.94
+idisco_brain10,Naive+Pup,7.0,526157192,FRP5,"Frontal pole, layer 5",1577,0.368,0.3715,0.9904,4285.51,4244.42,1222,355,0.1857,0.1823,6581.5,1947.21
+idisco_brain10,Naive+Pup,7.0,1043,tspc,crossed tectospinal pathway,1575,0.503,0.503,1.0,3131.12,3131.12,709,866,0.2497,0.2533,2839.37,3418.7
+idisco_brain10,Naive+Pup,7.0,436,fx,columns of the fornix,1564,0.269,0.269,1.0,5813.45,5813.45,477,1087,0.1343,0.1348,3552.25,8066.79
+idisco_brain10,Naive+Pup,7.0,483,MH,Medial habenula,1552,0.3202,0.3202,1.0,4847.16,4847.16,703,849,0.1602,0.16,4387.32,5307.81
+idisco_brain10,Naive+Pup,7.0,182305701,SSp-un4,"Primary somatosensory area, unassigned, layer 4",1541,0.1546,0.188,0.8226,9966.05,8198.17,1263,278,0.0941,0.0605,13422.78,4592.67
+idisco_brain10,Naive+Pup,7.0,670,SSp-tr2/3,"Primary somatosensory area, trunk, layer 2/3",1540,0.1485,0.4238,0.3505,10367.1,3634.08,1540,0,0.1485,0.0,10367.1,0.0
+idisco_brain10,Naive+Pup,7.0,628,NOT,Nucleus of the optic tract,1538,0.2056,0.2056,1.0,7480.2,7480.2,950,588,0.1029,0.1028,9235.91,5722.63
+idisco_brain10,Naive+Pup,7.0,696,AUDpo1,"Posterior auditory area, layer 1",1537,0.1023,0.1128,0.9062,15031.78,13622.49,1257,280,0.0567,0.0455,22168.09,6147.51
+idisco_brain10,Naive+Pup,7.0,501,VISpm4,"posteromedial visual area, layer 4",1535,0.0645,0.0986,0.6543,23798.45,15571.41,1391,144,0.0493,0.0152,28198.92,9491.25
+idisco_brain10,Naive+Pup,7.0,1114,VISal4,"Anterolateral visual area, layer 4",1531,0.093,0.1037,0.8961,16470.67,14758.85,1066,465,0.0517,0.0413,20630.18,11264.19
+idisco_brain10,Naive+Pup,7.0,148,GU4,"Gustatory areas, layer 4",1526,0.1473,0.1473,1.0,10360.03,10360.03,560,966,0.0735,0.0738,7619.05,13089.99
+idisco_brain10,Naive+Pup,7.0,903,ECU,External cuneate nucleus,1523,0.2052,0.2052,1.0,7423.61,7423.61,713,810,0.1026,0.1026,6949.74,7897.62
+idisco_brain10,Naive+Pup,7.0,42,SCdw,"Superior colliculus, motor related, deep white layer",1502,0.3325,0.3325,1.0,4516.66,4516.66,763,739,0.1655,0.167,4609.4,4424.74
+idisco_brain10,Naive+Pup,7.0,802,sm,stria medullaris,1502,0.2702,0.2702,1.0,5558.78,5558.78,399,1103,0.1348,0.1354,2959.32,8147.74
+idisco_brain10,Naive+Pup,7.0,980,PMd,Dorsal premammillary nucleus,1500,0.1318,0.1318,1.0,11383.85,11383.85,755,745,0.0659,0.0659,11463.82,11303.94
+idisco_brain10,Naive+Pup,7.0,970,PGRNd,"Paragigantocellular reticular nucleus, dorsal part",1481,0.2387,0.2387,1.0,6204.36,6204.36,590,891,0.1193,0.1194,4946.94,7459.97
+idisco_brain10,Naive+Pup,7.0,893,SSs6b,"Supplemental somatosensory area, layer 6b",1477,0.2056,0.2056,1.0,7185.16,7185.16,504,973,0.1026,0.103,4914.08,9446.6
+idisco_brain10,Naive+Pup,7.0,63,PVHd,"Paraventricular hypothalamic nucleus, descending division",1450,0.1308,0.1308,1.0,11088.54,11088.54,619,831,0.0653,0.0654,9472.98,12702.17
+idisco_brain10,Naive+Pup,7.0,560581563,PIL,Posterior intralaminar thalamic nucleus,1448,0.1756,0.1756,1.0,8244.84,8244.84,768,680,0.0879,0.0877,8736.58,7752.05
+idisco_brain10,Naive+Pup,7.0,15,PT,Parataenial nucleus,1396,0.2298,0.2298,1.0,6075.34,6075.34,681,715,0.115,0.1148,5920.93,6230.09
+idisco_brain10,Naive+Pup,7.0,312782604,VISrl1,"Rostrolateral area, layer 1",1392,0.0848,0.1697,0.4997,16418.72,8204.83,1392,0,0.0848,0.0,16418.72,0.0
+idisco_brain10,Naive+Pup,7.0,1077,PR,Perireunensis nucleus,1376,0.1515,0.1515,1.0,9081.57,9081.57,505,871,0.0758,0.0757,6663.92,11500.72
+idisco_brain10,Naive+Pup,7.0,229,sV,sensory root of the trigeminal nerve,1350,0.6956,0.6956,1.0,1940.79,1940.79,846,504,0.3474,0.3482,2435.3,1447.43
+idisco_brain10,Naive+Pup,7.0,312782558,VISa4,"Anterior area, layer 4",1338,0.0776,0.1552,0.4998,17247.13,8620.96,1338,0,0.0776,0.0,17247.13,0.0
+idisco_brain10,Naive+Pup,7.0,268,NLOT2,"Nucleus of the lateral olfactory tract, pyramidal layer",1335,0.1494,0.1494,1.0,8934.43,8934.43,597,738,0.0747,0.0747,7986.62,9883.24
+idisco_brain10,Naive+Pup,7.0,155,LD,Lateral dorsal nucleus of thalamus,1333,1.0159,1.0159,1.0,1312.15,1312.15,684,649,0.5082,0.5077,1346.0,1278.27
+idisco_brain10,Naive+Pup,7.0,298,MA,Magnocellular nucleus,1327,0.3646,0.3646,1.0,3639.82,3639.82,548,779,0.1823,0.1822,3005.31,4274.71
+idisco_brain10,Naive+Pup,7.0,218,LP,Lateral posterior nucleus of the thalamus,1304,1.204,1.204,1.0,1083.1,1083.1,765,539,0.6016,0.6024,1271.69,894.77
+idisco_brain10,Naive+Pup,7.0,72,ADP,Anterodorsal preoptic nucleus,1278,0.0998,0.0998,1.0,12810.02,12810.02,538,740,0.0504,0.0494,10676.59,14987.34
+idisco_brain10,Naive+Pup,7.0,364,PSTN,Parasubthalamic nucleus,1272,0.1661,0.1661,1.0,7659.77,7659.77,472,800,0.0832,0.0829,5673.93,9653.09
+idisco_brain10,Naive+Pup,7.0,589508451,Pa5,Paratrigeminal nucleus,1257,0.1025,0.1025,1.0,12257.81,12257.81,214,1043,0.0511,0.0515,4188.38,20270.88
+idisco_brain10,Naive+Pup,7.0,182305693,SSp-un1,"Primary somatosensory area, unassigned, layer 1",1254,0.0831,0.1662,0.4999,15097.07,7546.4,1254,0,0.0831,0.0,15097.07,0.0
+idisco_brain10,Naive+Pup,7.0,581,TRS,Triangular nucleus of septum,1225,0.3563,0.3563,1.0,3437.99,3437.99,442,783,0.1762,0.1802,2509.14,4346.23
+idisco_brain10,Naive+Pup,7.0,1108,ccg,genu of corpus callosum,1223,0.83,0.83,1.0,1473.52,1473.52,467,756,0.4137,0.4163,1128.96,1815.88
+idisco_brain10,Naive+Pup,7.0,312782612,VISrl4,"Rostrolateral area, layer 4",1215,0.0736,0.1465,0.5028,16499.05,8296.17,1215,0,0.0734,0.0003,16555.25,0.0
+idisco_brain10,Naive+Pup,7.0,186,LH,Lateral habenula,1214,0.3458,0.3458,1.0,3510.41,3510.41,440,774,0.173,0.1728,2543.58,4478.03
+idisco_brain10,Naive+Pup,7.0,263,AVP,Anteroventral preoptic nucleus,1203,0.0922,0.0922,1.0,13053.92,13053.92,486,717,0.0459,0.0462,10583.19,15507.94
+idisco_brain10,Naive+Pup,7.0,869,VISpl4,"Posterolateral visual area, layer 4",1202,0.0361,0.0361,1.0,33331.02,33331.02,607,595,0.0182,0.0179,33374.57,33286.71
+idisco_brain10,Naive+Pup,7.0,1005,AUDp6b,"Primary auditory area, layer 6b",1183,0.0544,0.0544,1.0,21731.34,21731.34,593,590,0.0272,0.0272,21773.95,21688.68
+idisco_brain10,Naive+Pup,7.0,312782616,VISrl5,"Rostrolateral area, layer 5",1179,0.1518,0.2441,0.6217,7768.56,4829.8,1128,51,0.1218,0.03,9262.51,1700.89
+idisco_brain10,Naive+Pup,7.0,50,PRC,Precommissural nucleus,1155,0.1714,0.1714,1.0,6739.61,6739.61,572,583,0.0858,0.0856,6669.34,6810.0
+idisco_brain10,Naive+Pup,7.0,250,LSc,"Lateral septal nucleus, caudal (caudodorsal) part",1135,0.5628,0.5628,1.0,2016.77,2016.77,672,463,0.2816,0.2812,2386.28,1646.68
+idisco_brain10,Naive+Pup,7.0,544,CEAc,"Central amygdalar nucleus, capsular part",1133,0.3095,0.3095,1.0,3660.93,3660.93,509,624,0.1546,0.1549,3292.17,4029.06
+idisco_brain10,Naive+Pup,7.0,959,AUDv1,"Ventral auditory area, layer 1",1133,0.1459,0.2902,0.5029,7764.43,3904.58,1133,0,0.1459,0.0,7764.43,0.0
+idisco_brain10,Naive+Pup,7.0,935,ACAd1,"Anterior cingulate area, dorsal part, layer 1",1122,0.547,0.5958,0.918,2051.19,1883.09,592,530,0.2681,0.2789,2207.8,1900.6
+idisco_brain10,Naive+Pup,7.0,878,SSp-m1,"Primary somatosensory area, mouth, layer 1",1117,0.7316,0.7827,0.9348,1526.71,1427.19,511,606,0.3904,0.3412,1308.79,1776.07
+idisco_brain10,Naive+Pup,7.0,310,SF,Septofimbrial nucleus,1116,0.4742,0.4742,1.0,2353.5,2353.5,346,770,0.2336,0.2406,1481.4,3200.0
+idisco_brain10,Naive+Pup,7.0,884,amc,amygdalar capsule,1091,0.1644,0.1644,1.0,6636.63,6636.63,589,502,0.0835,0.0809,7053.89,6205.91
+idisco_brain10,Naive+Pup,7.0,312782620,VISrl6a,"Rostrolateral area, layer 6a",1090,0.1427,0.1514,0.9426,7639.07,7200.66,707,383,0.0757,0.067,9341.04,5716.42
+idisco_brain10,Naive+Pup,7.0,206,RM,Nucleus raphe magnus,1054,0.1196,0.1196,1.0,8809.72,8809.72,433,621,0.0538,0.0658,8041.79,9438.14
+idisco_brain10,Naive+Pup,7.0,607344834,IPR,"Interpeduncular nucleus, rostral",1042,0.0799,0.0799,1.0,13045.38,13045.38,430,612,0.0389,0.041,11061.09,14926.83
+idisco_brain10,Naive+Pup,7.0,556,ILA2/3,"Infralimbic area, layer 2/3",1038,0.1431,0.1431,1.0,7254.78,7254.78,746,292,0.0716,0.0715,10424.45,4083.02
+idisco_brain10,Naive+Pup,7.0,230,RPA,Nucleus raphe pallidus,1032,0.0678,0.0678,1.0,15232.47,15232.47,470,562,0.0303,0.0374,15497.17,15017.95
+idisco_brain10,Naive+Pup,7.0,551,CEAl,"Central amygdalar nucleus, lateral part",1028,0.2599,0.2599,1.0,3955.03,3955.03,574,454,0.13,0.1299,4414.85,3494.83
+idisco_brain10,Naive+Pup,7.0,249,AUDpo6a,"Posterior auditory area, layer 6a",1003,0.0789,0.0789,1.0,12713.8,12713.8,495,508,0.0396,0.0393,12506.91,12922.1
+idisco_brain10,Naive+Pup,7.0,260,NLOT1,"Nucleus of the lateral olfactory tract, molecular layer",979,0.1114,0.1114,1.0,8786.43,8786.43,428,551,0.0557,0.0557,7681.44,9891.73
+idisco_brain10,Naive+Pup,7.0,182305709,SSp-un6a,"Primary somatosensory area, unassigned, layer 6a",967,0.2944,0.2944,1.0,3284.93,3284.93,489,478,0.147,0.1474,3327.59,3242.4
+idisco_brain10,Naive+Pup,7.0,540,PERI1,"Perirhinal area, layer 1",961,0.1113,0.2223,0.501,8630.93,4323.96,961,0,0.1113,0.0,8633.35,0.0
+idisco_brain10,Naive+Pup,7.0,1061,PPT,Posterior pretectal nucleus,961,0.1441,0.1441,1.0,6667.1,6667.1,499,462,0.072,0.0722,6932.06,6402.77
+idisco_brain10,Naive+Pup,7.0,563807435,PoT,Posterior triangular thalamic nucleus,934,0.2798,0.2798,1.0,3337.76,3337.76,563,371,0.1397,0.1401,4029.97,2647.64
+idisco_brain10,Naive+Pup,7.0,312782550,VISa1,"Anterior area, layer 1",922,0.0507,0.2388,0.2122,18189.89,3860.77,922,0,0.0507,0.0,18189.89,0.0
+idisco_brain10,Naive+Pup,7.0,326,scp,superior cerebelar peduncles,918,0.4396,0.4396,1.0,2088.37,2088.37,426,492,0.2191,0.2204,1943.96,2231.93
+idisco_brain10,Naive+Pup,7.0,836,ECT1,Ectorhinal area/Layer 1,916,0.1322,0.2607,0.5072,6927.09,3513.58,916,0,0.1322,0.0,6927.09,0.0
+idisco_brain10,Naive+Pup,7.0,182305705,SSp-un5,"Primary somatosensory area, unassigned, layer 5",913,0.2544,0.2579,0.9864,3588.31,3539.62,529,384,0.1291,0.1253,4096.81,3064.34
+idisco_brain10,Naive+Pup,7.0,588,ACAv1,"Anterior cingulate area, ventral part, layer 1",904,0.4734,0.4734,1.0,1909.63,1909.63,607,297,0.234,0.2394,2593.67,1240.81
+idisco_brain10,Naive+Pup,7.0,606826647,MMl,"Medial mammillary nucleus, lateral part",903,0.2134,0.2134,1.0,4231.06,4231.06,382,521,0.1066,0.1068,3584.23,4876.28
+idisco_brain10,Naive+Pup,7.0,255,AV,Anteroventral nucleus of thalamus,902,0.416,0.416,1.0,2168.43,2168.43,430,472,0.2078,0.2082,2069.17,2267.53
+idisco_brain10,Naive+Pup,7.0,312782594,VISli6a,"Laterointermediate area, layer 6a",902,0.0794,0.0794,1.0,11363.78,11363.78,503,399,0.0398,0.0395,12624.31,10093.28
+idisco_brain10,Naive+Pup,7.0,598,AUDv6b,"Ventral auditory area, layer 6b",897,0.0452,0.0452,1.0,19823.2,19823.2,445,452,0.022,0.0233,20270.46,19401.74
+idisco_brain10,Naive+Pup,7.0,1031,GPi,"Globus pallidus, internal segment",896,0.4234,0.4234,1.0,2116.01,2116.01,383,513,0.2118,0.2116,1808.34,2423.92
+idisco_brain10,Naive+Pup,7.0,621,V,Motor nucleus of trigeminal,893,0.3546,0.3546,1.0,2518.6,2518.6,517,376,0.1775,0.1771,2912.93,2123.36
+idisco_brain10,Naive+Pup,7.0,68,FRP1,"Frontal pole, layer 1",881,0.1532,0.2534,0.6045,5751.12,3476.42,632,249,0.0876,0.0656,7215.13,3796.09
+idisco_brain10,Naive+Pup,7.0,1109,PS,Parastrial nucleus,878,0.0965,0.0965,1.0,9102.87,9102.87,322,556,0.0483,0.0482,6667.1,11545.75
+idisco_brain10,Naive+Pup,7.0,707,ILA1,"Infralimbic area, layer 1",871,0.1501,0.1501,1.0,5801.23,5801.23,558,313,0.0731,0.077,7629.14,4064.94
+idisco_brain10,Naive+Pup,7.0,912,LING,Lingula (I),871,0.1211,0.1211,1.0,7191.85,7191.85,388,483,0.0599,0.0612,6478.48,7889.74
+idisco_brain10,Naive+Pup,7.0,601,VISal6a,"Anterolateral visual area, layer 6a",869,0.1117,0.1117,1.0,7781.73,7781.73,497,372,0.0563,0.0554,8825.75,6719.73
+idisco_brain10,Naive+Pup,7.0,178,LGv,Ventral part of the lateral geniculate complex,863,0.4046,0.4046,1.0,2133.17,2133.17,328,535,0.2021,0.2025,1622.88,2642.59
+idisco_brain10,Naive+Pup,7.0,804,FF,Fields of Forel,859,0.2412,0.2412,1.0,3560.85,3560.85,203,656,0.121,0.1203,1678.34,5453.88
+idisco_brain10,Naive+Pup,7.0,964,ee,"corpus callosum, extreme capsule",852,0.0935,0.0935,1.0,9115.35,9115.35,577,275,0.0467,0.0467,12350.5,5882.35
+idisco_brain10,Naive+Pup,7.0,1062,SSp-bfd6b,"Primary somatosensory area, barrel field, layer 6b",831,0.1467,0.1467,1.0,5664.5,5664.5,310,521,0.0741,0.0726,4185.65,7172.3
+idisco_brain10,Naive+Pup,7.0,30,PVa,"Periventricular hypothalamic nucleus, anterior part",819,0.0499,0.0499,1.0,16426.2,16426.2,494,325,0.0246,0.0253,20073.65,12871.29
+idisco_brain10,Naive+Pup,7.0,301,st,stria terminalis,814,0.3063,0.3063,1.0,2657.82,2657.82,470,344,0.1533,0.153,3066.26,2248.6
+idisco_brain10,Naive+Pup,7.0,604,NI,Nucleus incertus,808,0.1059,0.1059,1.0,7631.64,7631.64,344,464,0.0519,0.054,6625.34,8600.06
+idisco_brain10,Naive+Pup,7.0,866,sctv,ventral spinocerebellar tract,808,0.2854,0.2854,1.0,2831.52,2831.52,260,548,0.1425,0.1429,1824.76,3835.52
+idisco_brain10,Naive+Pup,7.0,1045,ECT6b,Ectorhinal area/Layer 6b,795,0.0563,0.0563,1.0,14109.82,14109.82,436,359,0.0268,0.0295,16242.14,12169.49
+idisco_brain10,Naive+Pup,7.0,1074,VISal1,"Anterolateral visual area, layer 1",793,0.0648,0.1172,0.5531,12232.35,6765.13,757,36,0.0589,0.0059,12847.52,6095.24
+idisco_brain10,Naive+Pup,7.0,203,LIN,Linear nucleus of the medulla,784,0.0617,0.0617,1.0,12709.22,12709.22,299,485,0.0309,0.0308,9689.11,15732.39
+idisco_brain10,Naive+Pup,7.0,286,SCH,Suprachiasmatic nucleus,784,0.0661,0.0661,1.0,11864.74,11864.74,446,338,0.033,0.0331,13515.15,10218.23
+idisco_brain10,Naive+Pup,7.0,599,CM,Central medial nucleus of the thalamus,766,0.2498,0.2498,1.0,3066.88,3066.88,352,414,0.1225,0.1272,2872.74,3253.84
+idisco_brain10,Naive+Pup,7.0,401,VISam4,"Anteromedial visual area, layer 4",764,0.0302,0.0603,0.5004,25321.6,12670.64,764,0,0.0302,0.0,25321.6,0.0
+idisco_brain10,Naive+Pup,7.0,1066,VISam2/3,"Anteromedial visual area, layer 2/3",748,0.0553,0.2078,0.2658,13538.46,3599.13,748,0,0.0553,0.0,13538.46,0.0
+idisco_brain10,Naive+Pup,7.0,916,bsc,brachium of the superior colliculus,747,0.1994,0.1994,1.0,3745.83,3745.83,448,299,0.0995,0.1,4504.63,2990.93
+idisco_brain10,Naive+Pup,7.0,64,AD,Anterodorsal nucleus,744,0.1601,0.1601,1.0,4646.37,4646.37,211,533,0.0802,0.0799,2630.31,6670.32
+idisco_brain10,Naive+Pup,7.0,560581559,Xi,Xiphoid thalamic nucleus,743,0.0873,0.0873,1.0,8509.66,8509.66,252,491,0.0415,0.0458,6067.72,10724.91
+idisco_brain10,Naive+Pup,7.0,629,VAL,Ventral anterior-lateral complex of the thalamus,736,0.8174,0.8174,1.0,900.41,900.41,195,541,0.4092,0.4083,476.59,1325.17
+idisco_brain10,Naive+Pup,7.0,689,VLPO,Ventrolateral preoptic nucleus,736,0.067,0.067,1.0,10977.39,10977.39,430,306,0.0334,0.0336,12859.81,9104.6
+idisco_brain10,Naive+Pup,7.0,12,IF,Interfascicular nucleus raphe,716,0.0869,0.0869,1.0,8243.21,8243.21,280,436,0.0426,0.0443,6576.15,9846.15
+idisco_brain10,Naive+Pup,7.0,62,mlf,medial longitudinal fascicle,712,0.1477,0.1477,1.0,4820.99,4820.99,264,448,0.0734,0.0743,3596.42,6031.13
+idisco_brain10,Naive+Pup,7.0,246,RR,"Midbrain reticular nucleus, retrorubral area",704,0.1382,0.1382,1.0,5093.38,5093.38,262,442,0.069,0.0692,3794.52,6389.88
+idisco_brain10,Naive+Pup,7.0,690,mtt,mammillothalamic tract,704,0.1294,0.1294,1.0,5441.55,5441.55,156,548,0.0651,0.0643,2397.69,8520.89
+idisco_brain10,Naive+Pup,7.0,667,FRP2/3,"Frontal pole, layer 2/3",701,0.1901,0.234,0.8122,3687.96,2995.33,561,140,0.105,0.0851,5344.45,1644.94
+idisco_brain10,Naive+Pup,7.0,413,vVIIIn,vestibular nerve,692,0.2504,0.2504,1.0,2764.03,2764.03,262,430,0.1251,0.1252,2093.91,3433.56
+idisco_brain10,Naive+Pup,7.0,414,SPFm,"Subparafascicular nucleus, magnocellular part",679,0.0695,0.0695,1.0,9767.59,9767.59,319,360,0.0347,0.0349,9204.69,10327.21
+idisco_brain10,Naive+Pup,7.0,312782652,VISpor6b,"Postrhinal area, layer 6b",678,0.0327,0.0327,1.0,20761.72,20761.72,352,326,0.0163,0.0164,21619.96,19908.4
+idisco_brain10,Naive+Pup,7.0,989,FN,Fastigial nucleus,663,0.501,0.501,1.0,1323.44,1323.44,188,475,0.2507,0.2503,750.03,1897.63
+idisco_brain10,Naive+Pup,7.0,91,IP,Interposed nucleus,662,0.8615,0.8615,1.0,768.46,768.46,291,371,0.4307,0.4307,675.59,861.32
+idisco_brain10,Naive+Pup,7.0,217,SUV,Superior vestibular nucleus,642,0.354,0.354,1.0,1813.32,1813.32,379,263,0.1771,0.1769,2139.73,1486.53
+idisco_brain10,Naive+Pup,7.0,595,fr,fasciculus retroflexus,631,0.1669,0.1669,1.0,3780.92,3780.92,247,384,0.0832,0.0837,2967.52,4590.21
+idisco_brain10,Naive+Pup,7.0,534,SUT,Supratrigeminal nucleus,613,0.26,0.26,1.0,2357.69,2357.69,396,217,0.1302,0.1298,3041.04,1672.04
+idisco_brain10,Naive+Pup,7.0,123,KF,Koelliker-Fuse subnucleus,609,0.1753,0.1753,1.0,3473.18,3473.18,449,160,0.0877,0.0876,5118.63,1825.96
+idisco_brain10,Naive+Pup,7.0,549009215,P5,Peritrigeminal zone,606,0.3206,0.3206,1.0,1890.43,1890.43,323,283,0.1598,0.1608,2021.12,1760.5
+idisco_brain10,Naive+Pup,7.0,1086,SSp-tr4,"Primary somatosensory area, trunk, layer 4",595,0.0762,0.1526,0.4996,7804.88,3899.24,595,0,0.076,0.0003,7832.17,0.0
+idisco_brain10,Naive+Pup,7.0,1029,POL,Posterior limiting nucleus of the thalamus,592,0.2055,0.2055,1.0,2881.44,2881.44,279,313,0.1025,0.1029,2720.71,3041.6
+idisco_brain10,Naive+Pup,7.0,1088,MGm,"Medial geniculate complex, medial part",580,0.2503,0.2503,1.0,2316.96,2316.96,465,115,0.1251,0.1253,3718.14,918.05
+idisco_brain10,Naive+Pup,7.0,1126,TMd,"Tuberomammillary nucleus, dorsal part",576,0.035,0.035,1.0,16435.13,16435.13,329,247,0.0173,0.0177,18986.47,13940.04
+idisco_brain10,Naive+Pup,7.0,210,LM,Lateral mammillary nucleus,572,0.0774,0.0774,1.0,7394.06,7394.06,164,408,0.0388,0.0385,4222.04,10593.1
+idisco_brain10,Naive+Pup,7.0,197,RL,Rostral linear nucleus raphe,570,0.0554,0.0554,1.0,10287.65,10287.65,179,391,0.0264,0.029,6790.75,13461.0
+idisco_brain10,Naive+Pup,7.0,609,SPA,Subparafascicular area,563,0.1321,0.1321,1.0,4262.12,4262.12,237,326,0.0649,0.0672,3654.06,4848.71
+idisco_brain10,Naive+Pup,7.0,335,PERI6a,"Perirhinal area, layer 6a",549,0.0513,0.0537,0.9549,10705.67,10222.87,367,182,0.0267,0.0246,13743.71,7404.96
+idisco_brain10,Naive+Pup,7.0,580,NB,Nucleus of the brachium of the inferior colliculus,540,0.0876,0.0876,1.0,6163.72,6163.72,312,228,0.0437,0.0439,7139.08,5192.88
+idisco_brain10,Naive+Pup,7.0,207,AP,Area postrema,526,0.0531,0.0531,1.0,9909.92,9909.92,256,270,0.0259,0.0272,9893.72,9925.33
+idisco_brain10,Naive+Pup,7.0,422,SPFp,"Subparafascicular nucleus, parvicellular part",526,0.1343,0.1343,1.0,3915.78,3915.78,308,218,0.0673,0.0671,4579.93,3249.94
+idisco_brain10,Naive+Pup,7.0,366,SMT,Submedial nucleus of the thalamus,524,0.3075,0.3075,1.0,1703.89,1703.89,121,403,0.1536,0.1539,787.71,2618.21
+idisco_brain10,Naive+Pup,7.0,880,DTN,Dorsal tegmental nucleus,518,0.1037,0.1037,1.0,4995.03,4995.03,212,306,0.0518,0.0519,4089.21,5900.57
+idisco_brain10,Naive+Pup,7.0,576073699,VMPO,Ventromedial preoptic nucleus,509,0.0502,0.0502,1.0,10148.29,10148.29,304,205,0.0251,0.025,12107.03,8184.65
+idisco_brain10,Naive+Pup,7.0,238,RPO,Nucleus raphe pontis,508,0.0963,0.0963,1.0,5274.5,5274.5,145,363,0.0483,0.048,3002.26,7560.04
+idisco_brain10,Naive+Pup,7.0,526157196,FRP6a,"Frontal pole, layer 6a",506,0.1123,0.1123,1.0,4507.8,4507.8,263,243,0.0561,0.0562,4688.58,4327.21
+idisco_brain10,Naive+Pup,7.0,1096,AMd,"Anteromedial nucleus, dorsal part",498,0.2447,0.2447,1.0,2034.99,2034.99,137,361,0.1223,0.1225,1120.51,2948.07
+idisco_brain10,Naive+Pup,7.0,846,DN,Dentate nucleus,491,0.3361,0.3361,1.0,1460.9,1460.9,255,236,0.168,0.1681,1517.86,1403.98
+idisco_brain10,Naive+Pup,7.0,1039,GR,Gracile nucleus,483,0.0818,0.0818,1.0,5908.26,5908.26,326,157,0.0408,0.041,7990.81,3833.65
+idisco_brain10,Naive+Pup,7.0,1104,AMv,"Anteromedial nucleus, ventral part",483,0.166,0.166,1.0,2908.82,2908.82,159,324,0.0831,0.083,1914.22,3904.35
+idisco_brain10,Naive+Pup,7.0,872,DR,Dorsal nucleus raphe,477,0.1533,0.1533,1.0,3110.66,3110.66,181,296,0.0724,0.081,2501.4,3655.03
+idisco_brain10,Naive+Pup,7.0,1139,NLOT3,"Nucleus of the lateral olfactory tract, layer 3",456,0.0578,0.0578,1.0,7885.44,7885.44,200,256,0.0289,0.029,6926.41,8841.88
+idisco_brain10,Naive+Pup,7.0,1044,PP,Peripeduncular nucleus,451,0.0614,0.0614,1.0,7340.79,7340.79,165,286,0.0306,0.0309,5398.77,9263.16
+idisco_brain10,Naive+Pup,7.0,312782570,VISa6b,"Anterior area, layer 6b",443,0.0398,0.0398,1.0,11127.16,11127.16,269,174,0.0202,0.0197,13345.74,8852.15
+idisco_brain10,Naive+Pup,7.0,54,mfb,medial forebrain bundle,433,0.0498,0.0498,1.0,8698.05,8698.05,125,308,0.0248,0.0249,5031.45,12350.88
+idisco_brain10,Naive+Pup,7.0,744,cbc,cerebellar commissure,424,0.0684,0.0684,1.0,6198.26,6198.26,97,327,0.0344,0.034,2816.7,9626.49
+idisco_brain10,Naive+Pup,7.0,143,AMBv,"Nucleus ambiguus, ventral division",419,0.0219,0.0219,1.0,19099.72,19099.72,339,80,0.011,0.011,30905.98,7293.45
+idisco_brain10,Naive+Pup,7.0,325,SGN,Suprageniculate nucleus,417,0.1818,0.1818,1.0,2294.16,2294.16,297,120,0.0909,0.0909,3267.66,1320.5
+idisco_brain10,Naive+Pup,7.0,58,MT,Medial terminal nucleus of the accessory optic tract,413,0.043,0.043,1.0,9601.16,9601.16,194,219,0.0215,0.0215,9003.63,10200.87
+idisco_brain10,Naive+Pup,7.0,390,SO,Supraoptic nucleus,413,0.0468,0.0468,1.0,8816.54,8816.54,180,233,0.0232,0.0236,7741.94,9875.5
+idisco_brain10,Naive+Pup,7.0,452,MEPO,Median preoptic nucleus,409,0.0405,0.0405,1.0,10087.09,10087.09,187,222,0.0182,0.0223,10264.15,9942.62
+idisco_brain10,Naive+Pup,7.0,209,LAV,Lateral vestibular nucleus,405,0.2875,0.2875,1.0,1408.47,1408.47,246,159,0.1435,0.144,1714.1,1103.93
+idisco_brain10,Naive+Pup,7.0,222,RO,Nucleus raphe obscurus,402,0.0384,0.0384,1.0,10479.84,10479.84,188,214,0.0167,0.0217,11287.05,9860.33
+idisco_brain10,Naive+Pup,7.0,1006,SSp-tr1,"Primary somatosensory area, trunk, layer 1",399,0.0242,0.2044,0.1182,16517.46,1952.14,399,0,0.0242,0.0,16517.46,0.0
+idisco_brain10,Naive+Pup,7.0,102,nst,nigrostriatal tract,396,0.1124,0.1124,1.0,3523.92,3523.92,182,214,0.0561,0.0563,3246.38,3800.22
+idisco_brain10,Naive+Pup,7.0,121,VISl6b,"Lateral visual area, layer 6b",396,0.0385,0.0385,1.0,10281.54,10281.54,211,185,0.0195,0.019,10820.51,9728.84
+idisco_brain10,Naive+Pup,7.0,380,cuf,cuneate fascicle,396,0.0223,0.0223,1.0,17760.34,17760.34,151,245,0.0112,0.0111,13497.21,22053.45
+idisco_brain10,Naive+Pup,7.0,575,CL,Central lateral nucleus of the thalamus,393,0.3616,0.3616,1.0,1086.86,1086.86,191,202,0.1817,0.1799,1051.17,1122.9
+idisco_brain10,Naive+Pup,7.0,607344838,IPC,"Interpeduncular nucleus, caudal",388,0.0682,0.0682,1.0,5691.5,5691.5,153,235,0.0328,0.0354,4662.86,6646.05
+idisco_brain10,Naive+Pup,7.0,349,sup,supraoptic commissures,385,0.0261,0.0261,1.0,14736.84,14736.84,250,135,0.0132,0.013,18979.83,10422.2
+idisco_brain10,Naive+Pup,7.0,1079,MGv,"Medial geniculate complex, ventral part",384,0.2771,0.2771,1.0,1385.58,1385.58,192,192,0.1385,0.1386,1385.81,1385.34
+idisco_brain10,Naive+Pup,7.0,733,VPM,Ventral posteromedial nucleus of the thalamus,380,1.6447,1.6447,1.0,231.04,231.04,165,215,0.8221,0.8227,200.71,261.35
+idisco_brain10,Naive+Pup,7.0,59,IMD,Intermediodorsal nucleus of the thalamus,370,0.1761,0.1761,1.0,2101.15,2101.15,138,232,0.085,0.0911,1622.93,2547.7
+idisco_brain10,Naive+Pup,7.0,882,MOp6b,"Primary motor area, Layer 6b",370,0.1852,0.1852,1.0,1997.98,1997.98,163,207,0.0935,0.0917,1742.73,2258.44
+idisco_brain10,Naive+Pup,7.0,765,x,Nucleus x,368,0.057,0.057,1.0,6459.68,6459.68,90,278,0.0285,0.0285,3156.16,9770.46
+idisco_brain10,Naive+Pup,7.0,607344846,IPL,"Interpeduncular nucleus, lateral",368,0.062,0.062,1.0,5936.98,5936.98,133,235,0.031,0.031,4290.32,7584.47
+idisco_brain10,Naive+Pup,7.0,158,pc,posterior commissure,366,0.0525,0.0525,1.0,6975.58,6975.58,182,184,0.0255,0.027,7150.4,6810.87
+idisco_brain10,Naive+Pup,7.0,1113,IAD,Interanterodorsal nucleus of the thalamus,363,0.1129,0.1129,1.0,3215.5,3215.5,152,211,0.0564,0.0565,2696.23,3733.48
+idisco_brain10,Naive+Pup,7.0,1072,MGd,"Medial geniculate complex, dorsal part",350,0.1722,0.1722,1.0,2032.48,2032.48,174,176,0.086,0.0862,2022.15,2042.8
+idisco_brain10,Naive+Pup,7.0,279,RSPagl6b,"Retrosplenial area, lateral agranular part, layer 6b",340,0.0361,0.0361,1.0,9415.84,9415.84,197,143,0.0182,0.0179,10813.04,7993.01
+idisco_brain10,Naive+Pup,7.0,681,mtg,mammillotegmental tract,337,0.0663,0.0663,1.0,5085.59,5085.59,80,257,0.0334,0.0329,2394.76,7821.21
+idisco_brain10,Naive+Pup,7.0,469,VISpm6b,"posteromedial visual area, layer 6b",335,0.028,0.028,1.0,11950.95,11950.95,217,118,0.0143,0.0137,15161.57,8601.37
+idisco_brain10,Naive+Pup,7.0,606826651,MMm,"Medial mammillary nucleus, medial part",334,0.1361,0.1361,1.0,2454.19,2454.19,207,127,0.0682,0.0679,3035.75,1870.23
+idisco_brain10,Naive+Pup,7.0,292,BA,Bed nucleus of the accessory olfactory tract,333,0.025,0.025,1.0,13295.07,13295.07,136,197,0.0126,0.0125,10812.42,15799.5
+idisco_brain10,Naive+Pup,7.0,441,VISam6b,"Anteromedial visual area, layer 6b",331,0.0249,0.0249,1.0,13281.5,13281.5,171,160,0.0126,0.0123,13561.34,12994.92
+idisco_brain10,Naive+Pup,7.0,673,mp,mammillary peduncle,331,0.0322,0.0322,1.0,10273.52,10273.52,66,265,0.016,0.0162,4120.98,16354.87
+idisco_brain10,Naive+Pup,7.0,358,SLD,Sublaterodorsal nucleus,324,0.0471,0.0471,1.0,6877.61,6877.61,161,163,0.0237,0.0234,6801.32,6954.67
+idisco_brain10,Naive+Pup,7.0,930,PF,Parafascicular nucleus,320,0.4896,0.4896,1.0,653.58,653.58,91,229,0.2445,0.2451,372.19,934.28
+idisco_brain10,Naive+Pup,7.0,140,AQ,cerebral aqueduct,319,0.4062,0.4062,1.0,785.32,785.32,173,146,0.1967,0.2095,879.43,696.95
+idisco_brain10,Naive+Pup,7.0,374,SNc,"Substantia nigra, compact part",318,0.1973,0.1973,1.0,1611.53,1611.53,189,129,0.0984,0.0989,1920.3,1304.27
+idisco_brain10,Naive+Pup,7.0,549009223,PC5,Parvicellular motor 5 nucleus,315,0.0701,0.0701,1.0,4492.98,4492.98,101,214,0.0353,0.0348,2863.98,6141.7
+idisco_brain10,Naive+Pup,7.0,243,AUDd6b,"Dorsal auditory area, layer 6b",313,0.0303,0.0303,1.0,10336.43,10336.43,111,202,0.0152,0.015,7286.15,13424.71
+idisco_brain10,Naive+Pup,7.0,622,RSPv6b,"Retrosplenial area, ventral part, layer 6b",299,0.0488,0.0488,1.0,6131.37,6131.37,170,129,0.0248,0.024,6868.69,5371.5
+idisco_brain10,Naive+Pup,7.0,98,SEZ,subependymal zone,298,0.1365,0.1365,1.0,2182.65,2182.65,128,170,0.0677,0.0688,1890.61,2469.92
+idisco_brain10,Naive+Pup,7.0,189,RH,Rhomboid nucleus,297,0.0911,0.0911,1.0,3260.94,3260.94,121,176,0.0445,0.0465,2717.19,3781.13
+idisco_brain10,Naive+Pup,7.0,611,hbc,habenular commissure,296,0.0475,0.0475,1.0,6229.53,6229.53,147,149,0.0236,0.024,6238.73,6220.48
+idisco_brain10,Naive+Pup,7.0,496345668,LGd-co,"Dorsal part of the lateral geniculate complex, core",292,0.419,0.419,1.0,696.98,696.98,238,54,0.2098,0.2092,1134.43,258.18
+idisco_brain10,Naive+Pup,7.0,849,VISC6b,"Visceral area, layer 6b",290,0.0502,0.0502,1.0,5781.93,5781.93,90,200,0.0248,0.0254,3634.07,7876.92
+idisco_brain10,Naive+Pup,7.0,805,VISpm1,"posteromedial visual area, layer 1",285,0.0165,0.1883,0.0874,17321.94,1513.82,269,16,0.0153,0.0011,17531.57,14422.54
+idisco_brain10,Naive+Pup,7.0,908,act,"anterior commissure, temporal limb",282,0.2126,0.2126,1.0,1326.38,1326.38,177,105,0.106,0.1066,1669.57,985.05
+idisco_brain10,Naive+Pup,7.0,19,IG,Induseum griseum,276,0.1243,0.1243,1.0,2219.65,2219.65,74,202,0.0607,0.0636,1219.05,3174.07
+idisco_brain10,Naive+Pup,7.0,271,SAG,Nucleus sagulum,269,0.0982,0.0982,1.0,2738.78,2738.78,167,102,0.049,0.0492,3408.16,2072.38
+idisco_brain10,Naive+Pup,7.0,531,MPT,Medial pretectal area,265,0.0441,0.0441,1.0,6012.05,6012.05,119,146,0.022,0.0221,5409.09,6612.88
+idisco_brain10,Naive+Pup,7.0,330,RSPd6b,"Retrosplenial area, dorsal part, layer 6b",263,0.032,0.032,1.0,8222.77,8222.77,160,103,0.016,0.016,10009.78,6437.5
+idisco_brain10,Naive+Pup,7.0,93,moV,motor root of the trigeminal nerve,259,0.0596,0.0596,1.0,4343.82,4343.82,99,160,0.0299,0.0298,3315.54,5375.33
+idisco_brain10,Naive+Pup,7.0,470,STN,Subthalamic nucleus,255,0.1947,0.1947,1.0,1309.48,1309.48,227,28,0.0973,0.0975,2334.19,287.23
+idisco_brain10,Naive+Pup,7.0,510,SSp-ll6b,"Primary somatosensory area, lower limb, layer 6b",247,0.0504,0.0504,1.0,4904.75,4904.75,115,132,0.0254,0.025,4529.23,5286.61
+idisco_brain10,Naive+Pup,7.0,312782624,VISrl6b,"Rostrolateral area, layer 6b",243,0.0287,0.0287,1.0,8475.2,8475.2,139,104,0.0145,0.0142,9575.89,7346.58
+idisco_brain10,Naive+Pup,7.0,607344862,IPRL,"Interpeduncular nucleus, rostrolateral",243,0.0191,0.0191,1.0,12705.88,12705.88,46,197,0.0097,0.0095,4756.06,20839.67
+idisco_brain10,Naive+Pup,7.0,975,EW,Edinger-Westphal nucleus,242,0.026,0.026,1.0,9307.69,9307.69,100,142,0.0108,0.0152,9302.33,9311.48
+idisco_brain10,Naive+Pup,7.0,591,CLI,Central linear nucleus raphe,240,0.0834,0.0834,1.0,2876.4,2876.4,110,130,0.0412,0.0423,2672.74,3074.65
+idisco_brain10,Naive+Pup,7.0,798,VIIn,facial nerve,236,0.079,0.079,1.0,2986.16,2986.16,71,165,0.0394,0.0396,1801.03,4165.68
+idisco_brain10,Naive+Pup,7.0,198,pyd,pyramidal decussation,234,0.0689,0.0689,1.0,3394.38,3394.38,143,91,0.0333,0.0357,4298.73,2551.03
+idisco_brain10,Naive+Pup,7.0,456,AUDpo6b,"Posterior auditory area, layer 6b",233,0.0178,0.0178,1.0,13080.7,13080.7,119,114,0.0091,0.0087,13108.43,13051.88
+idisco_brain10,Naive+Pup,7.0,1120,IAM,Interanteromedial nucleus of the thalamus,227,0.0428,0.0428,1.0,5298.32,5298.32,100,127,0.0213,0.0216,4705.88,5881.33
+idisco_brain10,Naive+Pup,7.0,2,SSp-m6b,"Primary somatosensory area, mouth, layer 6b",226,0.1147,0.1147,1.0,1970.84,1970.84,87,139,0.0573,0.0573,1517.58,2423.98
+idisco_brain10,Naive+Pup,7.0,484682528,stc,commissural branch of stria terminalis,225,0.0355,0.0355,1.0,6343.61,6343.61,103,122,0.0177,0.0178,5818.18,6867.19
+idisco_brain10,Naive+Pup,7.0,732,MMme,"Medial mammillary nucleus, median part",223,0.0776,0.0776,1.0,2873.36,2873.36,66,157,0.0375,0.0401,1760.0,3914.3
+idisco_brain10,Naive+Pup,7.0,819,ACAv6b,"Anterior cingulate area, ventral part, 6b",216,0.062,0.062,1.0,3485.63,3485.63,129,87,0.0309,0.0311,4173.91,2800.8
+idisco_brain10,Naive+Pup,7.0,929,SSp-n6b,"Primary somatosensory area, nose, layer 6b",216,0.0536,0.0536,1.0,4027.97,4027.97,92,124,0.0267,0.0269,3439.25,4613.95
+idisco_brain10,Naive+Pup,7.0,549009203,RPF,Retroparafascicular nucleus,215,0.0624,0.0624,1.0,3446.03,3446.03,86,129,0.0313,0.0311,2746.51,4150.83
+idisco_brain10,Naive+Pup,7.0,177,NR,Nucleus of Roller,210,0.0304,0.0304,1.0,6917.14,6917.14,134,76,0.0151,0.0152,8859.5,4988.72
+idisco_brain10,Naive+Pup,7.0,587,ND,Nucleus of Darkschewitsch,208,0.0917,0.0917,1.0,2267.42,2267.42,98,110,0.0459,0.0458,2134.06,2401.09
+idisco_brain10,Naive+Pup,7.0,1020,PO,Posterior complex of the thalamus,208,1.2522,1.2522,1.0,166.11,166.11,98,110,0.6261,0.626,156.51,175.71
+idisco_brain10,Naive+Pup,7.0,397,vtd,ventral tegmental decussation,207,0.0372,0.0372,1.0,5566.39,5566.39,74,133,0.0182,0.019,4061.75,7011.53
+idisco_brain10,Naive+Pup,7.0,607344850,IPI,"Interpeduncular nucleus, intermediate",206,0.0329,0.0329,1.0,6266.16,6266.16,122,84,0.0165,0.0163,7372.99,5144.5
+idisco_brain10,Naive+Pup,7.0,706,OP,Olivary pretectal nucleus,205,0.0583,0.0583,1.0,3514.6,3514.6,97,108,0.0292,0.0291,3319.79,3710.14
+idisco_brain10,Naive+Pup,7.0,607344842,IPA,"Interpeduncular nucleus, apical",204,0.0255,0.0255,1.0,8004.9,8004.9,52,152,0.012,0.0135,4350.33,11233.26
+idisco_brain10,Naive+Pup,7.0,653,VI,Abducens nucleus,203,0.0305,0.0305,1.0,6665.98,6665.98,76,127,0.0152,0.0152,4993.84,8336.41
+idisco_brain10,Naive+Pup,7.0,461,SSp-tr6b,"Primary somatosensory area, trunk, layer 6b",202,0.0343,0.0343,1.0,5889.75,5889.75,152,50,0.0172,0.0171,8843.64,2922.37
+idisco_brain10,Naive+Pup,7.0,589508455,VeCB,Vestibulocerebellar nucleus,197,0.0852,0.0852,1.0,2312.97,2312.97,53,144,0.0427,0.0425,1242.49,3386.99
+idisco_brain10,Naive+Pup,7.0,606826655,MMp,"Medial mammillary nucleus, posterior part",195,0.0373,0.0373,1.0,5226.13,5226.13,108,87,0.0182,0.0191,5927.96,4556.46
+idisco_brain10,Naive+Pup,7.0,606826659,MMd,"Medial mammillary nucleus, dorsal part",190,0.0762,0.0762,1.0,2493.34,2493.34,131,59,0.0377,0.0385,3473.07,1533.09
+idisco_brain10,Naive+Pup,7.0,599626927,PDTg,Posterodorsal tegmental nucleus,187,0.0478,0.0478,1.0,3908.56,3908.56,78,109,0.0239,0.024,3267.02,4547.59
+idisco_brain10,Naive+Pup,7.0,280,B,Barrington's nucleus,185,0.0155,0.0155,1.0,11911.47,11911.47,80,105,0.0077,0.0079,10427.7,13359.84
+idisco_brain10,Naive+Pup,7.0,718,VPL,Ventral posterolateral nucleus of the thalamus,185,0.8767,0.8767,1.0,211.01,211.01,89,96,0.4388,0.438,202.84,219.19
+idisco_brain10,Naive+Pup,7.0,907,PCN,Paracentral nucleus,185,0.2384,0.2384,1.0,775.99,775.99,58,127,0.119,0.1194,487.27,1063.87
+idisco_brain10,Naive+Pup,7.0,939,AMBd,"Nucleus ambiguus, dorsal division",184,0.0212,0.0212,1.0,8665.19,8665.19,75,109,0.0106,0.0106,7058.82,10273.93
+idisco_brain10,Naive+Pup,7.0,607344830,PN,Paranigral nucleus,184,0.022,0.022,1.0,8375.53,8375.53,79,105,0.0108,0.0111,7285.3,9438.2
+idisco_brain10,Naive+Pup,7.0,312782598,VISli6b,"Laterointermediate area, layer 6b",183,0.016,0.016,1.0,11404.09,11404.09,99,84,0.0078,0.0082,12646.71,10220.53
+idisco_brain10,Naive+Pup,7.0,649,VISal6b,"Anterolateral visual area, layer 6b",179,0.0222,0.0222,1.0,8056.26,8056.26,102,77,0.0112,0.011,9079.28,7009.96
+idisco_brain10,Naive+Pup,7.0,607344858,IPDL,"Interpeduncular nucleus, dorsolateral",176,0.0379,0.0379,1.0,4644.95,4644.95,34,142,0.0189,0.019,1801.32,7467.54
+idisco_brain10,Naive+Pup,7.0,874,PBG,Parabigeminal nucleus,173,0.0446,0.0446,1.0,3882.19,3882.19,72,101,0.0224,0.0222,3213.39,4558.53
+idisco_brain10,Naive+Pup,7.0,336,csc,superior colliculus commissure,172,0.0274,0.0274,1.0,6279.52,6279.52,82,90,0.0133,0.0141,6181.39,6371.68
+idisco_brain10,Naive+Pup,7.0,560581551,Eth,Ethmoid nucleus of the thalamus,172,0.2364,0.2364,1.0,727.56,727.56,79,93,0.1178,0.1186,670.47,784.29
+idisco_brain10,Naive+Pup,7.0,982,FC,Fasciola cinerea,165,0.0617,0.0617,1.0,2675.45,2675.45,53,112,0.0305,0.0311,1735.04,3598.39
+idisco_brain10,Naive+Pup,7.0,1026,SSp-ul6b,"Primary somatosensory area, upper limb, layer 6b",165,0.0743,0.0743,1.0,2221.75,2221.75,95,70,0.0371,0.0372,2562.16,1882.35
+idisco_brain10,Naive+Pup,7.0,741,VPMpc,"Ventral posteromedial nucleus of the thalamus, parvicellular part",160,0.2143,0.2143,1.0,746.57,746.57,24,136,0.107,0.1073,224.36,1266.96
+idisco_brain10,Naive+Pup,7.0,614454277,Su3,Supraoculomotor periaqueductal gray,157,0.042,0.042,1.0,3740.88,3740.88,55,102,0.021,0.021,2624.91,4853.53
+idisco_brain10,Naive+Pup,7.0,496345664,LGd-sh,"Dorsal part of the lateral geniculate complex, shell",153,0.2075,0.2075,1.0,737.4,737.4,48,105,0.104,0.1035,461.61,1014.49
+idisco_brain10,Naive+Pup,7.0,850,uf,uncinate fascicle,152,0.0849,0.0849,1.0,1791.2,1791.2,52,100,0.0424,0.0425,1226.69,2354.67
+idisco_brain10,Naive+Pup,7.0,859,PAS,Parasolitary nucleus,149,0.028,0.028,1.0,5327.37,5327.37,81,68,0.014,0.014,5779.26,4873.46
+idisco_brain10,Naive+Pup,7.0,355,AIp6b,"Agranular insular area, posterior part, layer 6b",146,0.0207,0.0207,1.0,7062.74,7062.74,56,90,0.0103,0.0104,5455.1,8648.65
+idisco_brain10,Naive+Pup,7.0,318,SG,Supragenual nucleus,143,0.0174,0.0174,1.0,8237.62,8237.62,71,72,0.0086,0.0088,8261.82,8213.9
+idisco_brain10,Naive+Pup,7.0,914,PD,Posterodorsal preoptic nucleus,141,0.0116,0.0116,1.0,12145.36,12145.36,60,81,0.0058,0.0058,10406.5,13860.96
+idisco_brain10,Naive+Pup,7.0,927,ACAd6b,"Anterior cingulate area, dorsal part, layer 6b",141,0.0248,0.0248,1.0,5696.97,5696.97,100,41,0.0123,0.0125,8142.49,3288.22
+idisco_brain10,Naive+Pup,7.0,662,GU6b,"Gustatory areas, layer 6b",140,0.0393,0.0393,1.0,3558.38,3558.38,21,119,0.0201,0.0193,1046.73,6171.8
+idisco_brain10,Naive+Pup,7.0,781,y,Nucleus y,139,0.0235,0.0235,1.0,5926.72,5926.72,54,85,0.0117,0.0118,4614.15,7234.04
+idisco_brain10,Naive+Pup,7.0,147,LC,Locus ceruleus,134,0.0145,0.0145,1.0,9211.6,9211.6,80,54,0.0073,0.0072,10916.84,7480.52
+idisco_brain10,Naive+Pup,7.0,132,PL6b,"Prelimbic area, layer 6b",133,0.0214,0.0214,1.0,6208.61,6208.61,76,57,0.0107,0.0107,7100.73,5317.78
+idisco_brain10,Naive+Pup,7.0,488,ORBl6b,"Orbital area, lateral part, layer 6b",133,0.0454,0.0454,1.0,2929.11,2929.11,71,62,0.0227,0.0227,3131.63,2727.15
+idisco_brain10,Naive+Pup,7.0,1116,gVIIn,genu of the facial nerve,132,0.0288,0.0288,1.0,4578.86,4578.86,43,89,0.0144,0.0144,2984.82,6171.18
+idisco_brain10,Naive+Pup,7.0,66,LT,Lateral terminal nucleus of the accessory optic tract,129,0.0179,0.0179,1.0,7197.91,7197.91,81,48,0.0089,0.009,9094.74,5324.09
+idisco_brain10,Naive+Pup,7.0,67,INC,Interstitial nucleus of Cajal,126,0.0795,0.0795,1.0,1585.53,1585.53,38,88,0.0395,0.0399,960.89,2204.31
+idisco_brain10,Naive+Pup,7.0,553,sctd,dorsal spinocerebellar tract,123,0.1468,0.1468,1.0,837.8,837.8,108,15,0.0733,0.0735,1473.77,203.99
+idisco_brain10,Naive+Pup,7.0,393,VISpl6b,"Posterolateral visual area, layer 6b",120,0.0086,0.0086,1.0,13938.29,13938.29,53,67,0.0044,0.0042,12071.17,15881.48
+idisco_brain10,Naive+Pup,7.0,753,pm,principal mammillary tract,119,0.0332,0.0332,1.0,3580.63,3580.63,40,79,0.0165,0.0168,2426.54,4716.42
+idisco_brain10,Naive+Pup,7.0,1085,MOs6b,"Secondary motor area, layer 6b",117,0.0748,0.0748,1.0,1564.56,1564.56,67,50,0.0376,0.0372,1782.21,1344.54
+idisco_brain10,Naive+Pup,7.0,368,PERI6b,"Perirhinal area, layer 6b",109,0.0132,0.0132,1.0,8275.21,8275.21,77,32,0.0067,0.0065,11568.08,4911.27
+idisco_brain10,Naive+Pup,7.0,831,AId6b,"Agranular insular area, dorsal part, layer 6b",107,0.049,0.049,1.0,2184.37,2184.37,22,85,0.0252,0.0238,872.37,3576.59
+idisco_brain10,Naive+Pup,7.0,356,PST,Preparasubthalamic nucleus,106,0.0128,0.0128,1.0,8313.73,8313.73,51,55,0.0065,0.0063,7903.15,8734.49
+idisco_brain10,Naive+Pup,7.0,1081,ILA6b,"Infralimbic area, layer 6b",106,0.0108,0.0108,1.0,9846.15,9846.15,69,37,0.0053,0.0055,12988.24,6785.1
+idisco_brain10,Naive+Pup,7.0,237,ts,solitary tract,99,0.0094,0.0094,1.0,10577.63,10577.63,42,57,0.0047,0.0047,8960.0,12200.67
+idisco_brain10,Naive+Pup,7.0,763,OV,Vascular organ of the lamina terminalis,98,0.0088,0.0088,1.0,11200.0,11200.0,48,50,0.0042,0.0046,11505.62,10921.5
+idisco_brain10,Naive+Pup,7.0,607344854,IPDM,"Interpeduncular nucleus, dorsomedial",95,0.019,0.019,1.0,5008.24,5008.24,19,76,0.0098,0.0092,1939.39,8286.2
+idisco_brain10,Naive+Pup,7.0,100,IPN,Interpeduncular nucleus,94,0.0121,0.0121,1.0,7742.6,7742.6,29,65,0.0059,0.0063,4923.08,10400.0
+idisco_brain10,Naive+Pup,7.0,496345672,LGd-ip,"Dorsal part of the lateral geniculate complex, ipsilateral zone",90,0.0958,0.0958,1.0,939.03,939.03,61,29,0.0478,0.048,1274.98,604.17
+idisco_brain10,Naive+Pup,7.0,332,ASO,Accessory supraoptic group,89,0.0061,0.0061,1.0,14680.41,14680.41,60,29,0.003,0.003,19692.31,9616.58
+idisco_brain10,Naive+Pup,7.0,757,VTN,Ventral tegmental nucleus,84,0.0378,0.0378,1.0,2223.33,2223.33,29,55,0.0187,0.0191,1551.84,2880.52
+idisco_brain10,Naive+Pup,7.0,35,III,Oculomotor nucleus,82,0.0326,0.0326,1.0,2518.23,2518.23,19,63,0.0162,0.0164,1173.75,3847.33
+idisco_brain10,Naive+Pup,7.0,338,SFO,Subfornical organ,81,0.0216,0.0216,1.0,3751.09,3751.09,35,46,0.0104,0.0112,3358.32,4117.48
+idisco_brain10,Naive+Pup,7.0,350,SLC,Subceruleus nucleus,76,0.0265,0.0265,1.0,2871.31,2871.31,41,35,0.0132,0.0133,3112.69,2632.2
+idisco_brain10,Naive+Pup,7.0,460,MEV,Midbrain trigeminal nucleus,70,0.0095,0.0095,1.0,7392.74,7392.74,44,26,0.0048,0.0047,9142.86,5583.89
+idisco_brain10,Naive+Pup,7.0,633,cic,inferior colliculus commissure,67,0.018,0.018,1.0,3722.22,3722.22,27,40,0.009,0.009,3015.71,4421.42
+idisco_brain10,Naive+Pup,7.0,449,vhc,ventral hippocampal commissure,64,0.066,0.066,1.0,969.24,969.24,35,29,0.0326,0.0334,1072.8,868.1
+idisco_brain10,Naive+Pup,7.0,182305713,SSp-un6b,"Primary somatosensory area, unassigned, layer 6b",64,0.0246,0.0246,1.0,2598.98,2598.98,31,33,0.0124,0.0122,2492.46,2707.69
+idisco_brain10,Naive+Pup,7.0,549009227,I5,Intertrigeminal nucleus,56,0.044,0.044,1.0,1271.37,1271.37,26,30,0.0221,0.022,1176.8,1366.55
+idisco_brain10,Naive+Pup,7.0,506,das,dorsal acoustic stria,49,0.0121,0.0121,1.0,4056.92,4056.92,26,23,0.006,0.006,4310.88,3803.62
+idisco_brain10,Naive+Pup,7.0,549009219,Acs5,Accessory trigeminal nucleus,48,0.0143,0.0143,1.0,3361.05,3361.05,22,26,0.0072,0.007,3041.04,3689.58
+idisco_brain10,Naive+Pup,7.0,1092,em,external medullary lamina of the thalamus,47,0.1106,0.1106,1.0,424.92,424.92,28,19,0.055,0.0556,509.09,341.67
+idisco_brain10,Naive+Pup,7.0,549009211,MA3,Medial accesory oculomotor nucleus,47,0.0163,0.0163,1.0,2892.31,2892.31,8,39,0.0083,0.008,964.22,4903.73
+idisco_brain10,Naive+Pup,7.0,75,DT,Dorsal terminal nucleus of the accessory optic tract,43,0.0113,0.0113,1.0,3795.86,3795.86,25,18,0.0057,0.0057,4407.71,3182.32
+idisco_brain10,Naive+Pup,7.0,231,AT,Anterior tegmental nucleus,41,0.0431,0.0431,1.0,951.76,951.76,19,22,0.0216,0.0215,880.52,1023.26
+idisco_brain10,Naive+Pup,7.0,812,dscp,superior cerebellar peduncle decussation,40,0.0469,0.0469,1.0,852.2,852.2,26,14,0.0226,0.0243,1149.97,575.47
+idisco_brain10,Naive+Pup,7.0,563807439,IntG,Intermediate geniculate nucleus,37,0.0226,0.0226,1.0,1635.36,1635.36,24,13,0.0112,0.0115,2148.25,1135.06
+idisco_brain10,Naive+Pup,7.0,372,ICB,Infracerebellar nucleus,36,0.054,0.054,1.0,666.28,666.28,15,21,0.0271,0.0269,553.0,780.49
+idisco_brain10,Naive+Pup,7.0,680,ORBvl6b,"Orbital area, ventrolateral part, layer 6b",35,0.0101,0.0101,1.0,3462.13,3462.13,18,17,0.0052,0.0049,3480.36,3443.04
+idisco_brain10,Naive+Pup,7.0,1060,dtd,doral tegmental decussation,28,0.007,0.007,1.0,4026.97,4026.97,8,20,0.0034,0.0036,2359.45,5614.04
+idisco_brain10,Naive+Pup,7.0,576,ACVII,Accessory facial motor nucleus,27,0.0055,0.0055,1.0,4895.18,4895.18,14,13,0.0028,0.0027,5062.15,4727.27
+idisco_brain10,Naive+Pup,7.0,321,SubG,Subgeniculate nucleus,26,0.027,0.027,1.0,964.64,964.64,16,10,0.0133,0.0136,1201.88,733.1
+idisco_brain10,Naive+Pup,7.0,725,VPLpc,"Ventral posterolateral nucleus of the thalamus, parvicellular part",26,0.0988,0.0988,1.0,263.04,263.04,1,25,0.0494,0.0494,20.24,505.69
+idisco_brain10,Naive+Pup,7.0,832,IIIn,oculomotor nerve,26,0.0081,0.0081,1.0,3193.86,3193.86,5,21,0.0041,0.0041,1226.05,5169.23
+idisco_brain10,Naive+Pup,7.0,911,IVn,trochlear nerve,24,0.007,0.007,1.0,3428.57,3428.57,11,13,0.0035,0.0035,3171.17,3681.42
+idisco_brain10,Naive+Pup,7.0,428,mct,medial corticohypothalamic tract,21,0.0082,0.0082,1.0,2574.71,2574.71,7,14,0.0042,0.004,1684.21,3500.0
+idisco_brain10,Naive+Pup,7.0,115,IV,Trochlear nucleus,20,0.0071,0.0071,1.0,2819.38,2819.38,3,17,0.0035,0.0036,868.78,4669.53
+idisco_brain10,Naive+Pup,7.0,530,df,dorsal fornix,20,0.0374,0.0374,1.0,534.45,534.45,4,16,0.0184,0.019,217.13,842.11
+idisco_brain10,Naive+Pup,7.0,949,von,vomeronasal nerve,19,0.0135,0.0135,1.0,1410.67,1410.67,17,2,0.0068,0.0067,2501.15,299.77
+idisco_brain10,Naive+Pup,7.0,599626923,SCO,Subcommissural organ,19,0.0141,0.0141,1.0,1343.65,1343.65,7,12,0.0067,0.0074,1041.86,1616.84
+idisco_brain10,Naive+Pup,7.0,606826663,Pa4,Paratrochlear nucleus,19,0.016,0.016,1.0,1186.34,1186.34,1,18,0.008,0.0081,125.74,2232.56
+idisco_brain10,Naive+Pup,7.0,1030,SSp-ll1,"Primary somatosensory area, lower limb, layer 1",17,0.0061,0.2992,0.0204,2782.61,56.81,17,0,0.0061,0.0,2782.61,0.0
+idisco_brain10,Naive+Pup,7.0,527696977,ORBm6b,"Orbital area, medial part, layer 6b",17,0.0038,0.0038,1.0,4477.37,4477.37,7,10,0.0019,0.0019,3733.33,5203.25
+idisco_brain10,Naive+Pup,7.0,106,ISN,Inferior salivatory nucleus,16,0.0072,0.0072,1.0,2226.09,2226.09,10,6,0.0036,0.0036,2782.61,1669.57
+idisco_brain10,Naive+Pup,7.0,963,LRNp,"Lateral reticular nucleus, parvicellular part",16,0.0572,0.0572,1.0,279.63,279.63,0,16,0.0285,0.0287,0.0,557.73
+idisco_brain10,Naive+Pup,7.0,333,SH,Septohippocampal nucleus,12,0.0372,0.0372,1.0,322.69,322.69,6,6,0.0187,0.0185,320.8,324.6
+idisco_brain10,Naive+Pup,7.0,27,IGL,Intergeniculate leaflet of the lateral geniculate complex,6,0.069,0.069,1.0,86.98,86.98,4,2,0.0344,0.0345,116.15,57.89
+idisco_brain10,Naive+Pup,7.0,164,c,"central canal, spinal cord/medulla",6,0.0005,0.0005,1.0,12387.1,12387.1,0,6,0.0,0.0005,0.0,12800.0
+idisco_brain10,Naive+Pup,7.0,699,AIv6b,"Agranular insular area, ventral part, layer 6b",5,0.003,0.003,1.0,1649.48,1649.48,3,2,0.0015,0.0015,2000.0,1306.12
+idisco_brain10,Naive+Pup,7.0,287,BAC,Bed nucleus of the anterior commissure,3,0.0075,0.0075,1.0,397.52,397.52,2,1,0.0037,0.0038,533.33,263.37
+idisco_brain10,Naive+Pup,7.0,848,IIn,optic nerve,3,0.0709,0.0709,1.0,42.29,42.29,3,0,0.0355,0.0355,84.58,0.0
+idisco_brain10,Naive+Pup,7.0,281,VISam1,"Anteromedial visual area, layer 1",1,0.0007,0.1344,0.005,1488.37,7.44,1,0,0.0007,0.0,1488.37,0.0
+idisco_brain10,Naive+Pup,7.0,526322264,FRP6b,"Frontal pole, layer 6b",1,0.001,0.001,1.0,955.22,955.22,1,0,0.0005,0.0005,1939.39,0.0
+idisco_brain10,Naive+Pup,7.0,1051,tspd,direct tectospinal pathway,0,0.0,0.0,1.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0
