@@ -11,7 +11,7 @@ requirements, the run order, and what goes in and comes out.
 The c-Fos pipeline is adapted from [Zimmerman et al. 2025](https://github.com/cazimmerman/cta)
 and is designed to run on a SLURM cluster.
 
-The two tools are also kept as standalone repositories:
+Two tools are kept as standalone repositories:
 [section-atlas-registration](https://github.com/chlobair/section-atlas-registration) and
 [video-behavior-annotator](https://github.com/chlobair/video-behavior-annotator).
 
