@@ -1,0 +1,5 @@
+session,mouse,condition,included,raw,annotations
+mouse1_pre,mouse1,pre,true,raw/mouse1_pre,annotations/mouse1_pre_annotations.csv
+mouse1_post,mouse1,post,true,raw/mouse1_post,annotations/mouse1_post_annotations.csv
+mouse2_pre,mouse2,pre,true,raw/mouse2_pre,annotations/mouse2_pre_annotations.csv
+mouse2_post,mouse2,post,true,raw/mouse2_post,annotations/mouse2_post_annotations.csv
